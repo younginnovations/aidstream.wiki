@@ -7,11 +7,16 @@ There are two ways to create activity.
 ## 1. Form-based Entry
 You will be asked to enter the activity identifier first and then you will be able to add other activity information like title, description, transactions and so on. 
 
-![Activity Identifier: First step in Activity Creation](https://cloud.githubusercontent.com/assets/120488/13633849/bcf0a4da-e619-11e5-9751-ce5efe472a5d.png)
+![Activity Identifier: First step in Activity Creation](https://cloud.githubusercontent.com/assets/120488/13633984/e033ba62-e61a-11e5-9096-82a8b4f3faec.png)
 
 Your activity [iati-identifier](http://iatistandard.org/201/activity-standard/iati-activities/iati-activity/iati-identifier/) must be prefixed with your [organisation identifier](http://iatistandard.org/201/activity-standard/iati-activities/iati-activity/reporting-org/). In AidStream, you have to enter the latter part of the iati-identifier, since you already have entered the reporting-organisation-identifier in the settings page.
 
-Your activity-identifier must be unique in your account else you will be prompted to update the identifier. You will see some of the default values when you create activity, which you may edit after activity creation. 
+Your activity-identifier must be unique in your account else you will be prompted to update the identifier. 
+
+You will see some of the default values (if entered in **settings**) when you create activity, which you may edit after activity creation. 
+
+![Part of new Activity creation which you may change later](https://cloud.githubusercontent.com/assets/120488/13633994/f5eb2232-e61a-11e5-9f24-d2564da8e6c1.png)
+
 
 ## 2. Bulk Activity Import
 You can also import the activities directly into the system using standard csv template. There are only limited fields (see below) that you can import for now. These are minimum required fields for valid IATI activity file. 
