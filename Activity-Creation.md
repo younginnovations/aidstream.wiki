@@ -1,4 +1,4 @@
-Make sure that you have reporting-organisation entered before continuing Activity Entry. In any case, you will not be able to create Activity without entering those information in the settings page.
+Make sure that you have reporting-organisation entered before entering Activity Information. In any case, you will not be able to create Activity without entering **Reporting Organsation** information in the settings page.
 
 There are two ways to create activity.
 
@@ -6,7 +6,7 @@ There are two ways to create activity.
 2. Bulk Activity Import
 
 ## 1. Form-based Entry
-You will be asked to enter the activity identifier first and then you will be able to add other activity information like title, description, transactions and so on. 
+You will be asked to enter the activity identifier first and then you will be able to add other activity information like title, description, transactions and so on.
 
 ![Activity Identifier: First step in Activity Creation](https://cloud.githubusercontent.com/assets/120488/13633984/e033ba62-e61a-11e5-9096-82a8b4f3faec.png)
 
