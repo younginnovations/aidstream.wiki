@@ -21,6 +21,8 @@ After activity creation, you will see **Reporting Organisation** and **Activity 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/13634065/504d4db8-e61b-11e5-9917-b7fad73c44e1.png)
 
+There's a basic workflow in place to ensure that your activity is valid and compliant to the IATI standard version that you are using in AidStream. In the publishing workflow, you will be prompted with different errors based on whether mandatory fields are present or not. Also if you have legacy data that have been migrated from the previous system, you might see strange kinds of errors based on how you have entered data in previous system. 
+
 ## 2. Bulk Activity Import
 You can also import the activities directly into the system using standard csv template. There are only limited fields (see below) that you can import for now. These are minimum required fields for valid IATI activity file. 
 
