@@ -17,6 +17,9 @@ You will see some of the default values (if entered in **settings**) when you cr
 
 ![Part of new Activity creation which you may change later](https://cloud.githubusercontent.com/assets/120488/13633994/f5eb2232-e61a-11e5-9f24-d2564da8e6c1.png)
 
+After activity creation, you will see **Reporting Organisation** and **Activity Identifier** being filled. Now you may start filling different fields of Activity.
+
+![image](https://cloud.githubusercontent.com/assets/120488/13634065/504d4db8-e61b-11e5-9917-b7fad73c44e1.png)
 
 ## 2. Bulk Activity Import
 You can also import the activities directly into the system using standard csv template. There are only limited fields (see below) that you can import for now. These are minimum required fields for valid IATI activity file. 
