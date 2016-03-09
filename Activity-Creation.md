@@ -5,7 +5,7 @@ There are two ways to create activity.
 1. Form-based Entry
 2. Bulk Activity Import
 
-## 1. Form-based Entry
+### 1. Form-based Entry
 You will be asked to enter the activity identifier first and then you will be able to add other activity information like title, description, transactions and so on.
 
 ![Activity Identifier: First step in Activity Creation](https://cloud.githubusercontent.com/assets/120488/13633984/e033ba62-e61a-11e5-9096-82a8b4f3faec.png)
@@ -24,7 +24,7 @@ After activity creation, you will see **Reporting Organisation** and **Activity 
 
 There's a basic workflow in place to ensure that your activity is valid and compliant to the IATI standard version that you are using in AidStream. In the publishing workflow, you will be prompted with different errors based on whether mandatory fields are present or not. Also if you have legacy data that have been migrated from the previous system, you might see strange kinds of errors based on how you have entered data in previous system. 
 
-## 2. Bulk Activity Import
+### 2. Bulk Activity Import
 You can also import the activities directly into the system using standard csv template. There are only limited fields (see below) that you can import for now. These are minimum required fields for valid IATI activity file. 
 
 * Activity_Identifier
