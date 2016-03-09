@@ -1,6 +1,7 @@
 Make sure that you have reporting-organisation entered before continuing Activity Entry. In any case, you will not be able to create Activity without entering those information in the settings page.
 
 There are two ways to create activity.
+
 1. Form-based Entry
 2. Bulk Activity Import
 
