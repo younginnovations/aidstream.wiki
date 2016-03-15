@@ -1,7 +1,7 @@
 [[Creating a new Organisation]]
 
 [[Initial Setup to start using AidStream]]
-* [[Creating Reporting Organisation]]
+* [[Creating Reporting Organisation | Reporting Organisation]]
 * [[IATI Registry Information]]
 
 [[Activity Creation]]
@@ -17,6 +17,5 @@
 [[IATI Version Upgrade]]
 
 [[Users Management]]
-
 
 
