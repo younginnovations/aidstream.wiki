@@ -1,21 +1,22 @@
-[[Registration]]
+[[Creating a new Organisation]]
 
-[[Reporting Organisation]]
-
-[[Settings]]
-
-[[IATI Registry Information]]
+[[Initial Setup to start using AidStream]]
+* [[Creating Reporting Organisation]]
+* [[IATI Registry Information]]
 
 [[Activity Creation]]
 
+* [[Adding General Information to Activity]]
+* [[Adding Financial Information to Activity]]
+* [[Publishing Workflow]]
+
 [[Organisation Data Creation]]
+
+* [[Publishing Workflow]]
 
 [[IATI Version Upgrade]]
 
-[[Publishing Workflow]]
-
-[[Users]]
-
+[[Users Management]]
 
 
 
