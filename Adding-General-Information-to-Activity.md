@@ -6,7 +6,7 @@ In the activity page you can see a summary of information in the middle of the p
 **Completing the Basic Activity Information**
 * Title
 The first element is the Title. The title refers to the meaningful summary of the activity. It occurs only once, but may be repeated for different languages using the narrative field.
-# (![image](https://cloud.githubusercontent.com/assets/15105128/13873206/09e61270-ed18-11e5-86b3-9b62a6bd75c7.png)
+# ![image](https://cloud.githubusercontent.com/assets/15105128/13873206/09e61270-ed18-11e5-86b3-9b62a6bd75c7.png)
 
 * Description
 The title is followed by the description, which is usually longer than the title. 
