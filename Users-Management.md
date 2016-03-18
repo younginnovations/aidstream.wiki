@@ -3,10 +3,10 @@ Users with 2 roles are available publicly. They are:
 1. Organization Admin
 2. Organization User
 
-### Organization Admin
+### 1. Organization Admin
 This user have right to use every functionality under the Organization. This user can add new users to the organization with any of **Add, Edit, Delete and Publish** permissions.
 
-### Organization User
+### 2. Organization User
 These users are created by **Organization Admin**. They can only access the application according the permissions granted by **Organization Admin**. Settings page won't available for these users.
 
 Unregistered Organization may create and login to their account with default Admin by following [Creating a new Organisation Guide](https://github.com/younginnovations/aidstream-new/wiki/Creating-a-new-Organisation).
@@ -24,6 +24,7 @@ Once the user is created, it will redirect to **User List** page with success me
 
 ![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876349/99ddc9fa-ed2b-11e5-916a-64ec7070d70e.jpeg)
 
+### Updating User Informations
 Users can be edited inside view user page. From view page, admin can **Reset Password** and **Add/Edit Permissions**.
 
 ![User View](https://cloud.githubusercontent.com/assets/13153240/13876437/6ba93988-ed2c-11e5-94aa-cd68dd6653e1.jpeg)
