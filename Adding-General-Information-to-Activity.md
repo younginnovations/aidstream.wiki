@@ -6,17 +6,85 @@ There are two ways that you can create an activity.
 2. Upload an Activity
 
 1. Add an Activity Manually
-When we click on this button, a page for entering your 'Activity Identifier' appears. Click the 'Create Activity' button after you enter your unique activity identifier.
+When you click on this button, a page for entering your 'Activity Identifier' appears. Click the 'Create Activity' button after you enter your unique activity identifier.
 A message will appear that "Activity has been successfully created."
 You will then enter on the Activity page. 
 
 Element Menu 
 
-In the activity page you will see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page.Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
+In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
 
 Completing the Basic Activity Information 
-The first element is the Title. 
+* Title
+The first element is the Title. The title refers to the meaningful summary of the activity. It occurs only once, but may be repeated for different languages using the narrative field.
+#
 
+* Description
+The title is followed by the description, which is usually longer than the title. 
+#
+
+* Activity Status
+The activity status lets you choose an IATI code defining the current status of the activity i.e. ‘implementation’, ‘completion’ and so on.
+#
+
+* Activity Date 
+Activity Date refers to the planned, actual start and completion dates of the activity. Start dates may depict either the commencement of funding, planning or physical activity. End dates depict the ending of physical activity.The 'Add More' button can be used if you want to add more dates. If your project is in the implementation stage use ‘End Planned’ when selecting the Activity Date Type. You can also add narrative in the text box to explain why a start date was postponed.
+
+The narrative content may contain text for accurately recording less specific dates such as month, quarter, or year.
+
+* Contact Info
+ This is for the person who should be contacted in respect to this project.
+
+Completing the Participating Organization
+A participating organisation is any organisation which gives or receives money within this Activity. They’re likely to be:
+
+Funding organisations – donors to the projects.
+
+Accountable organisations – those who hold the grant contract and are responsible for the project.
+
+Implementing organisations – those who carry out the projects activities, may be grant holder, often partners who receive funds from the grant holder to carry out activities.
+
+If the organisation publishes to IATI it will have an unique IATI organisation identifier and it will need to be entered in the Identifier field. You can check a list of publishers to IATI on the IATI Registry. If they don’t publish to IATI they won’t have been assigned an identifier and this can be left blank.
+
+Select an organisation type.
+Use the Add More button to add more organisations.
+May contain the organisation name as narrative.
+
+If the reporting organisation plays a role in the activity it should be repeated here. One organisation may play more than one role (eg, funding and implementing): in such a case each role should be reported and the name of the organisation repeated.
+
+Completing the Geopolitical Information
+
+*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
 
