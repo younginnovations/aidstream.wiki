@@ -2,7 +2,7 @@
 
 ![settings](https://cloud.githubusercontent.com/assets/8382151/13873648/e26a72f6-ed1a-11e5-8922-2bf9012f55f8.png)
 
-**Here you can configure your organisation's settings**
+**_Here you can configure your organisation's settings._**
 
 You will only have to fill this once which will ensure your organisation's AidStream account is configured correctly.
 
