@@ -2,7 +2,6 @@
 
 If you have just registered an organization, then you should require to add Reporting Organization Field under **Settings**. Else, **Reporting Organization** and **Organization Identifier** will be added according to your data entered on **Settings**.
 ![organization_create](https://cloud.githubusercontent.com/assets/12490586/13872233/0f247526-ed11-11e5-961c-80b642a693cb.png)
-Fig. Add Organization Data
 
 As more data is entered, organisation data menu list gets green ticked which means that data for those elements have been entered and saved.
 
