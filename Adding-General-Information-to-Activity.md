@@ -1,10 +1,10 @@
 **Steps to create an activity file **
 
-Element Menu 
+**Element Menu** 
 
 In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
 
-Completing the Basic Activity Information 
+**Completing the Basic Activity Information **
 * Title
 The first element is the Title. The title refers to the meaningful summary of the activity. It occurs only once, but may be repeated for different languages using the narrative field.
 # (![image](https://cloud.githubusercontent.com/assets/15105128/13873206/09e61270-ed18-11e5-86b3-9b62a6bd75c7.png)
@@ -28,7 +28,7 @@ The narrative content may contain text for accurately recording less specific da
  This is for the person who should be contacted in respect to this project.
 
 
-Completing the Participating Organization
+**Completing the Participating Organization**
 
 A participating organisation is any organisation which gives or receives money within this Activity. They’re likely to be:
 
@@ -46,7 +46,7 @@ May contain the organisation name as narrative.
 
 If the reporting organisation plays a role in the activity it should be repeated here. One organisation may play more than one role (eg, funding and implementing): in such a case each role should be reported and the name of the organisation repeated.
 
-Completing the Geopolitical Information
+**Completing the Geopolitical Information**
 You are required to enter information on either the recipient country or recipient region. You are required to add a percentage. If the project takes place in just one country then this will be 100%, if more than one, weight the percentage accordingly.
 
 You can add a narrative using the text box.
@@ -66,7 +66,7 @@ A supranational geopolitical region that will benefit from this activity. For su
 * Location 
 Location refers to the sub-national geographical identification of the target locations of an activity. 
 
-Completing the Classifications
+**Completing the Classifications**
 
 Sector Code
 The sector code is where you describe the type of work or activities that your project is carrying out. Select a Vocabulary, most NGOs will chose to use the DAC-OECD vocabulary.
@@ -82,16 +82,16 @@ This item encodes the alignment of activities with both the functional and admin
 * Humanitarian Scope (included in the  version 2.02)
 The Humanitarian Scope Type codelist defines codes for types of humanitarian events and actions.
 
-Completing the Related Documents
+**Completing the Related Documents**
 
 Document Link
 You are required to upload or link to a document that relates to your project. e.g. concept note, proposal, log-frame, theory of change, annual report, case studies or mid-term review.
 
-Completing Relations
+**Completing Relations**
 * Related Activity 
 This refers to the  separately reported IATI activity that is related to this one. The ‘type’ attribute describes the type of relationship: eg. parent, child, multifunded etc.
 
-Completing Performance 
+**Completing Performance **
 
 * Condition
 Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.You can click Add more button to add one or more conditions.
