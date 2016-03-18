@@ -1,4 +1,4 @@
-**Publisher ID and The API Key** 
+**Publisher ID and the API Key** 
 
 - Enter information for your organisation's Type, Name, Language (the language you will report to IATI in)
 - Publisher ID - a short identifier(_usually a shorter name_) for your organisation.
