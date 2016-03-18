@@ -22,8 +22,11 @@ Activity Date refers to the planned, actual start and completion dates of the ac
 
 The narrative content may contain text for accurately recording less specific dates such as month, quarter, or year.
 
+![](https://cloud.githubusercontent.com/assets/15105128/13873497/f89b4cfe-ed19-11e5-8dee-b74c167e0ed8.png)
+
 * Contact Info
  This is for the person who should be contacted in respect to this project.
+
 
 Completing the Participating Organization
 
