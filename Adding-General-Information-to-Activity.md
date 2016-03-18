@@ -53,8 +53,16 @@ May contain the organisation name as narrative.
 If the reporting organisation plays a role in the activity it should be repeated here. One organisation may play more than one role (eg, funding and implementing): in such a case each role should be reported and the name of the organisation repeated.
 
 Completing the Geopolitical Information
+You are required to enter information on either the recipient country or recipient region. You are required to add a percentage. If the project takes place in just one country then this will be 100%, if more than one, weight the percentage accordingly.
 
-*
+You can add a narrative using the text box.
+
+* Recipient Country
+
+
+
+
+
 
 
 
@@ -85,7 +93,6 @@ Completing the Geopolitical Information
 
 
  
-
 
 
 
