@@ -80,8 +80,18 @@ The sector code is where you describe the type of work or activities that your p
 
 From the drop down menu of sector codes choose one that most accurately describes your project. You can add more codes and enter narrative in the text box to best try and describe your project. As with geopolitical information, use the percentage box to weight the codes.
 
-Collaboration Type
- It refers to the type of collaboration involved in the activity’s disbursements, e.g. “bilateral” or “multilateral”.
+Policy Marker 
+It refers to a policy or theme addressed by the activity. This element was designed for the reporting of OECD DAC CRS policy markers (columns 20-23 and 28-31 of the CRS++ reporting format) but the vocabulary attribute allows it use by other (including local) systems. This element can be repeated for each policy marker.
+
+Country Budget Items
+This item encodes the alignment of activities with both the functional and administrative classifications used in the recipient country’s Chart of Accounts. This applies to both on- and off-budget activities.
+
+
+
+
+
+
+
 
 
 
@@ -125,7 +135,6 @@ Collaboration Type
 
 
  
-
 
 
 
