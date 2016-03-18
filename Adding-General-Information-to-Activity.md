@@ -58,6 +58,13 @@ You are required to enter information on either the recipient country or recipie
 You can add a narrative using the text box.
 
 * Recipient Country
+Recipient country refers to the country that will benefit from this activity. If a specific country is not known, the recipient-region element should be used instead. For geographical location, use the location element.
+
+Multiple countries and regions can be reported, in which case the percentage attribute MUST be used to specify the share of total commitments across all reported countries and regions.
+
+The country can also be specified at transaction rather than activity level. If recipient-country OR recipient-region are reported at the transaction level, ALL transactions MUST contain a recipient-country or recipient-region element and iati-activity/recipient-country and iati-activity/recipient-region MUST NOT be used.
+
+If the project takes place in just one country then this will be 100%, if more than one, weight the percentage accordingly.
 
 
 
@@ -93,7 +100,6 @@ You can add a narrative using the text box.
 
 
  
-
 
 
 
