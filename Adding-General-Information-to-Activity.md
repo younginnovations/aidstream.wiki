@@ -7,15 +7,15 @@ In the activity page you can see a summary of information in the middle of the p
 Completing the Basic Activity Information 
 * Title
 The first element is the Title. The title refers to the meaningful summary of the activity. It occurs only once, but may be repeated for different languages using the narrative field.
-#
+# ![](![image](https://cloud.githubusercontent.com/assets/15105128/13873206/09e61270-ed18-11e5-86b3-9b62a6bd75c7.png)
 
 * Description
 The title is followed by the description, which is usually longer than the title. 
-#
+# ![](https://cloud.githubusercontent.com/assets/15105128/13873284/8a9749de-ed18-11e5-8560-d8c01869d436.png)
 
 * Activity Status
 The activity status lets you choose an IATI code defining the current status of the activity i.e. ‘implementation’, ‘completion’ and so on.
-#
+# ![](https://cloud.githubusercontent.com/assets/15105128/13873311/c04089ba-ed18-11e5-86df-f81269d07750.png)
 
 * Activity Date 
 Activity Date refers to the planned, actual start and completion dates of the activity. Start dates may depict either the commencement of funding, planning or physical activity. End dates depict the ending of physical activity.The 'Add More' button can be used if you want to add more dates. If your project is in the implementation stage use ‘End Planned’ when selecting the Activity Date Type. You can also add narrative in the text box to explain why a start date was postponed.
