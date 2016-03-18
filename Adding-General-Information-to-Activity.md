@@ -4,7 +4,7 @@
 
 In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
 
-**Completing the Basic Activity Information **
+**Completing the Basic Activity Information**
 * Title
 The first element is the Title. The title refers to the meaningful summary of the activity. It occurs only once, but may be repeated for different languages using the narrative field.
 # (![image](https://cloud.githubusercontent.com/assets/15105128/13873206/09e61270-ed18-11e5-86b3-9b62a6bd75c7.png)
@@ -91,7 +91,7 @@ You are required to upload or link to a document that relates to your project. e
 * Related Activity 
 This refers to the  separately reported IATI activity that is related to this one. The ‘type’ attribute describes the type of relationship: eg. parent, child, multifunded etc.
 
-**Completing Performance **
+**Completing Performance**
 
 * Condition
 Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.You can click Add more button to add one or more conditions.
