@@ -1,20 +1,21 @@
 To publish any activity in the IATI registry, there are certain steps that we need to follow. The steps are as follows: 
-1.  Information about the publishing id and api key for the organisation in the [IATI Registry](http://www.iatiregistry.org/publisher)
-2.  Completing all the required information. 
-3.  Moving the data to completed, verified and finally published state. 
+ 1.  Information about the publishing id and api key for the organisation in the [IATI Registry](http://www.iatiregistry.org/publisher)
+ 2.  Completing all the required information. 
+ 3.  Moving the data to completed, verified and finally published state. 
 
 1) Information about the login details and api key for the organisation in the IATI Registry 
 To publish your data in IATI registry, the organisation needs to have an account.The account has its unique pair of **Api key** and **Publishing Id**. This set of information must be included in the Settings page of the organisation. The publishing process fails if the keys do not match with the organisation.
 
 2) Completing all the required information 
    For the data to be published in the IATI standard,all the information must be filled out appropriately.There are certain elements that are compulsory fields for the data to be published. They are as follows: 
-        - Title
-        - Description
-        - Participating Organization
-        - Activity Status 
-        - Activity Date
-        - Recipient region or Recipient Country
-        - Sector 
+    
+ - Title
+ - Description
+ - Participating Organization
+ - Activity Status 
+ - Activity Date
+ - Recipient region or Recipient Country
+ - Sector 
 
 3) Moving the data to completed, verified and finally published state
 This process can be carried out from the activity page. 
@@ -30,6 +31,12 @@ Simply click on the "Mark as verified" and then "Mark as published" buttons.
  You will get a message if your activity file is published in the registry.You can also check your organisation page on the registry to make sure that the activity file is there - the page is updated the instant that you publish. If you already had the registry page open, make sure you click on the refresh button in your browser.
 
  If it could not be published to the registry, the appropriate error message will be shown. 
+
+You can go to the published files section to see the details of your published files.
+![](https://cloud.githubusercontent.com/assets/15105128/13876365/c8cf5bca-ed2b-11e5-98d4-2b3ce3938871.png)
+
+To view the published file we can click on the XML file and the data will appear in the XML format. 
+
 
 
 
