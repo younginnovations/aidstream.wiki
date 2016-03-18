@@ -14,7 +14,7 @@ Unregistered Organization may create and login to their account with default Adm
 ### Creating Organization Users
 Admin should go to **Users list** page by clicking on **Users** in **Main Menu** to the left. On **User List** page click **Add a user** button to create new user under the organization.
 
-![User List Page](https://cloud.githubusercontent.com/assets/13153240/13874207/6637d666-ed1e-11e5-91f3-ebf8c99851f2.jpeg)
+![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876884/64b5733c-ed2f-11e5-8efc-e9ffbb22583a.jpeg)
 
 Clicking on **Add a user** button will load form to enter user information. Enter user information and click **Sign Up** button to create the user else click **Cancel** to return to **User List**.
 
