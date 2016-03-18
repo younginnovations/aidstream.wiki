@@ -1,15 +1,5 @@
 **Steps to create an activity file **
 
-Go to the Activity page. You can see all the list of activities in this page. For adding a new activity ,click the "Add an Activity button".
-There are two ways that you can create an activity. 
-1. Add an Activity Manually
-2. Upload an Activity
-
-1. Add an Activity Manually
-When you click on this button, a page for entering your 'Activity Identifier' appears. Click the 'Create Activity' button after you enter your unique activity identifier.
-A message will appear that "Activity has been successfully created."
-You will then enter on the Activity page. 
-
 Element Menu 
 
 In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
@@ -101,13 +91,15 @@ This refers to the  separately reported IATI activity that is related to this on
 Completing Performance 
 
 * Condition
-Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.
+Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.You can click Add more button to add one or more conditions.
 
 * Result 
 Result refers to a container for reporting outputs, outcomes, impacts and other results that stem directly from the activity. This may be repeated for each type of result reported.
 
 * Legacy Data
 The legacy data element allows for the reporting of values held in a field in the reporting organisation’s system which is similar, but not identical to an IATI element.
+
+
 
 
 
