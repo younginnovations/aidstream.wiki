@@ -102,10 +102,15 @@ This refers to the  separately reported IATI activity that is related to this on
 Completing Performance 
 
 * Condition
+Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.
 
 * Result 
+Result refers to a container for reporting outputs, outcomes, impacts and other results that stem directly from the activity. This may be repeated for each type of result reported.
 
 * Legacy Data
+The legacy data element allows for the reporting of values held in a field in the reporting organisation’s system which is similar, but not identical to an IATI element.
+
+
  
 
 
