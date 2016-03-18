@@ -1,7 +1,7 @@
 To publish any activity in the IATI registry, there are certain steps that we need to follow. The steps are as follows: 
-1) Information about the publishing id and api key for the organisation in the [IATI Registry](http://www.iatiregistry.org/publisher)
-2) Completing all the required information. 
-3) Moving the data to completed, verified and finally published state. 
+1.  Information about the publishing id and api key for the organisation in the [IATI Registry](http://www.iatiregistry.org/publisher)
+2.  Completing all the required information. 
+3.  Moving the data to completed, verified and finally published state. 
 
 1) Information about the login details and api key for the organisation in the IATI Registry 
 To publish your data in IATI registry, the organisation needs to have an account.The account has its unique pair of **Api key** and **Publishing Id**. This set of information must be included in the Settings page of the organisation. The publishing process fails if the keys do not match with the organisation.
