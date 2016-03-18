@@ -83,14 +83,14 @@ The Humanitarian Scope Type codelist defines codes for types of humanitarian eve
 
 **Completing the Related Documents**
 
-**Document Link**
+* **Document Link**
 You are required to upload or link to a document that relates to your project. e.g. concept note, proposal, log-frame, theory of change, annual report, case studies or mid-term review.
 
-**Completing Relations**
+* **Completing Relations**
 * Related Activity 
 This refers to the  separately reported IATI activity that is related to this one. The ‘type’ attribute describes the type of relationship: eg. parent, child, multifunded etc.
 
-**Completing Performance**
+* **Completing Performance**
 
 * **Condition**
 Conditions refers to the specific terms and conditions attached to the activity that, if not met, may influence the delivery of commitments made by participating organisations.You can click Add more button to add one or more conditions.
