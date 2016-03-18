@@ -87,13 +87,12 @@ Country Budget Items
 This item encodes the alignment of activities with both the functional and administrative classifications used in the recipient country’s Chart of Accounts. This applies to both on- and off-budget activities.
 
 * Humanitarian Scope (included in the  version 2.02)
-
+The Humanitarian Scope Type codelist defines codes for types of humanitarian events and actions.
 
 Completing the Related Documents
 
 Document Link
 You are required to upload or link to a document that relates to your project. e.g. concept note, proposal, log-frame, theory of change, annual report, case studies or mid-term review.
-
 
 Completing Relations
 * Related Activity 
@@ -111,63 +110,66 @@ Result refers to a container for reporting outputs, outcomes, impacts and other 
 The legacy data element allows for the reporting of values held in a field in the reporting organisation’s system which is similar, but not identical to an IATI element.
 
 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
 
  
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
 
