@@ -36,6 +36,7 @@ The narrative content may contain text for accurately recording less specific da
  This is for the person who should be contacted in respect to this project.
 
 Completing the Participating Organization
+
 A participating organisation is any organisation which gives or receives money within this Activity. They’re likely to be:
 
 Funding organisations – donors to the projects.
@@ -65,6 +66,18 @@ Multiple countries and regions can be reported, in which case the percentage att
 The country can also be specified at transaction rather than activity level. If recipient-country OR recipient-region are reported at the transaction level, ALL transactions MUST contain a recipient-country or recipient-region element and iati-activity/recipient-country and iati-activity/recipient-region MUST NOT be used.
 
 If the project takes place in just one country then this will be 100%, if more than one, weight the percentage accordingly.
+
+* Recipient Region
+A supranational geopolitical region that will benefit from this activity. For sub-national geographical location, use the location element.
+
+* Location 
+Location refers to the sub-national geographical identification of the target locations of an activity. 
+
+Completing the Classifications
+
+
+
+
 
 
 
@@ -100,7 +113,6 @@ If the project takes place in just one country then this will be 100%, if more t
 
 
  
-
 
 
 
