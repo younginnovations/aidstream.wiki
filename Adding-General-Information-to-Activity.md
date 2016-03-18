@@ -1,4 +1,3 @@
-**Steps to create an activity file **
 
 **Element Menu** 
 
