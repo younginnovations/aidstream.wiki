@@ -75,6 +75,18 @@ Location refers to the sub-national geographical identification of the target lo
 
 Completing the Classifications
 
+Sector Code
+The sector code is where you describe the type of work or activities that your project is carrying out. Select a Vocabulary, most NGOs will chose to use the DAC-OECD vocabulary.
+
+From the drop down menu of sector codes choose one that most accurately describes your project. You can add more codes and enter narrative in the text box to best try and describe your project. As with geopolitical information, use the percentage box to weight the codes.
+
+Collaboration Type
+ It refers to the type of collaboration involved in the activity’s disbursements, e.g. “bilateral” or “multilateral”.
+
+
+
+
+
 
 
 
@@ -113,7 +125,6 @@ Completing the Classifications
 
 
  
-
 
 
 
