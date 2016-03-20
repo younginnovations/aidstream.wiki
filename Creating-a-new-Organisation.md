@@ -4,11 +4,10 @@ AidStream has been built to provide an elementary procedure for getting used to 
 
 * You can also get to the [registration page](http://www.aidstream.org/auth/register) through the 'Login/Register' button on the top right corner. Clicking on this button takes you to the [login page](http://www.aidstream.org/auth/login), where below the login form, you would see a [Create an account](http://www.aidstream.org/auth/register) link. You can click on the link to get to the registration page.
 
-```
-Please note that while creating your organisation-identifier, it recommended to use the short abbreviation of your organisation name that uniquely identifies your organisation. If your organisation is 'Acme Bellus Foundation', your organisation user identifier should be 'abf', depending upon it's availability. If the identifier is already taken, you will be asked to change it. 
 
-The first user that will be created will take *_admin* suffix. If your choose "abf" as your organisation-identifier, your first user will be "abf_admin". Later you may create other users in the system and they will take the organisation-identifier as prefix. 
-```
+> Please note that while creating your organisation-identifier, it recommended to use the short abbreviation of your organisation name that uniquely identifies your organisation. If your organisation is 'Acme Bellus Foundation', your organisation user identifier should be 'abf', depending upon it's availability. If the identifier is already taken, you will be asked to change it. 
+
+> The first user that will be created will take *_admin* suffix. If your choose "abf" as your organisation-identifier, your first user will be "abf_admin". Later you may create other users in the system and they will take the organisation-identifier as prefix. 
 
 ![register](https://cloud.githubusercontent.com/assets/8382151/13872105/f627f396-ed0f-11e5-8426-8a5a66edb826.png)
 
