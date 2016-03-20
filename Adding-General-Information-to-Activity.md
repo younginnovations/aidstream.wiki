@@ -3,7 +3,7 @@
 
 In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
 
-#### Completing the Basic Activity Information
+##### Completing the Basic Activity Information
 
 **Title**
 
@@ -42,7 +42,7 @@ If the organisation publishes to IATI it will have an unique IATI organisation i
 If the reporting organisation plays a role in the activity it should be repeated here. One organisation may play more than one role (eg, funding and implementing): in such a case each role should be reported and the name of the organisation repeated.
 
 
-**Completing the Geopolitical Information**
+##### **Completing the Geopolitical Information**
 
 You are required to enter information on either the recipient country or recipient region. You are required to add a percentage. If the project takes place in just one country, then this will be 100%; if more than one, you should weigh the percentage accordingly.
 
