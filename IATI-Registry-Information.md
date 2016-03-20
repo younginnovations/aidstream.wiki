@@ -5,6 +5,8 @@ AidStream can directly to publish your files to the IATI Registry. For this, it 
 
 ### Registering in [IATI Registry](iatiregistry.org)
 
+You will need to set up a user account and create a publisher account on [IATI Publisher Registry](http://www.iatiregistry.org/publisher) before you can configure your organisation's settings. Instructions on how to do this are on the [Registry website](http://www.iatiregistry.org/help).
+
 - You will be assigned an API key after you have created an account in the IATI Registry.
     - Login to the IATI Registry, where you will find the API key by clicking on the 'My account' tab from the user account dashboard, and scrolling down underneath the patterned square.
     - The API key is clearly marked and looks like a series of numbers and letters, coloured red.
