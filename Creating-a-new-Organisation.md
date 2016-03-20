@@ -12,5 +12,5 @@ The first user that will be created will take *_admin* suffix. If your choose "a
 
 * After having filled in all the required details, click on the register button and you're done creating an organisation on AidStream.
 
-**_Once registered you can log into AidStream using the registered credentials on the login page._**
+* Once registered you can log into AidStream using the registered credentials on the login page.
 ![login](https://cloud.githubusercontent.com/assets/8382151/13872926/fcddd006-ed15-11e5-9c52-63fcfdd87292.png)
