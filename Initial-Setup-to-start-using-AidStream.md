@@ -26,10 +26,11 @@ You need to create account in Registry and fill the Registry Info form. More det
     - Collaboration type to Default Aid Type can be left blank.
     - Select ‘5-Untied’ for the Default Tied Status.
 
-![default_field_values](https://cloud.githubusercontent.com/assets/8382151/13875529/746fc98e-ed26-11e5-9132-00b268dffd93.png)
+![default-field-values](https://cloud.githubusercontent.com/assets/120488/13904174/fc44d53a-eebf-11e5-8b95-a58f1286055f.png)
 
 #### Hide/Show Elements
 
 - Make sure the below boxes are checked to ensure that you see the correct fields when entering data.
 
-![default_field_groups](https://cloud.githubusercontent.com/assets/8382151/13875857/7303b6ee-ed28-11e5-8705-dd80921dfc18.png)
+![hide-show-elems](https://cloud.githubusercontent.com/assets/120488/13904189/496e5fa2-eec0-11e5-8dce-0509a647716f.png)
+
