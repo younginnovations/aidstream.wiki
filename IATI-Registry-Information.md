@@ -1,8 +1,15 @@
+IATI Registry Information is required to publish your files to the IATI Registry. It requires two pieces of information 
+
+* Published ID
+* API Key
+
+
 **Publisher ID and the API Key** 
 
 - Enter information for your organisation's Type, Name, Language (the language you will report to IATI in)
 - Publisher ID - a short identifier(_usually a shorter name_) for your organisation.
 
+Creating account in IATI Registry 
 - You will be assigned an API key after you have created an account in the IATI Registry.
     - Log in to the IATI Registry, where you will find the API key by clicking on the 'My account' tab from the user account dashboard, and scrolling down underneath the patterned square.
     - The API key is clearly marked and looks like a series of numbers and letters, coloured red.
