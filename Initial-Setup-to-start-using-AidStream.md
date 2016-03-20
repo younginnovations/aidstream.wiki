@@ -25,10 +25,6 @@ Reporting Organisation Information is mandatory and is explained [here](https://
 
 ![default_field_values](https://cloud.githubusercontent.com/assets/8382151/13875529/746fc98e-ed26-11e5-9132-00b268dffd93.png)
 
-
-![default_field_groups](https://cloud.githubusercontent.com/assets/8382151/13875857/7303b6ee-ed28-11e5-8705-dd80921dfc18.png)
-
-
 ### Hide/Show Elements
 
 - Make sure the below boxes are checked to ensure that you see the correct fields when entering data.
