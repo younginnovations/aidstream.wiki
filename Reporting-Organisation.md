@@ -2,7 +2,7 @@ You must create [Reporting Organisation](http://iatistandard.org/202/activity-st
 
 <img src="https://cloud.githubusercontent.com/assets/120488/13768211/80572ef0-ea9b-11e5-8eeb-b61563f9e000.png" width="800">
 
-## Reporting Organisation Identifier 
+### Reporting Organisation Identifier 
 
 You must follow the identifier structure while creating Reporting Organisation Identifier. It consists of three-part - country code, registration agency and registration number. 
 
