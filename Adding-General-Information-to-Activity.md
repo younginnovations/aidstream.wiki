@@ -60,7 +60,8 @@ Multiple countries and regions can be reported, in which case the percentage att
 
 A supranational geopolitical region that will benefit from this activity. For sub-national geographical location, use the location element.
 
-**Location **
+**Location**
+
 Location refers to the sub-national geographical identification of the target locations of an activity. 
 
 ##### **Completing the Classifications**
