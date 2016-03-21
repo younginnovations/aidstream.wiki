@@ -12,8 +12,6 @@
 
 [[Organisation Data Creation]]
 
-* [[Publishing Workflow]]
-
 [[IATI Version Upgrade]]
 
 [[Users Management]]
