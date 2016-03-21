@@ -15,3 +15,7 @@ AidStream has been built to provide an elementary procedure for getting used to 
 
 * Once registered you can log into AidStream using the registered credentials on the login page.
 ![login](https://cloud.githubusercontent.com/assets/8382151/13872926/fcddd006-ed15-11e5-9c52-63fcfdd87292.png)
+
+----
+
+Go to [setting up the settings to get started with AidStream](https://github.com/younginnovations/aidstream-new/wiki/Initial-Setup-to-start-using-AidStream)
