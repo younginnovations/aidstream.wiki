@@ -3,7 +3,7 @@
 
 In the activity page you can see a summary of information in the middle of the page and a list of activity elements in the right hand side of the page. Whenever we fill any activity element, the green tick mark appears to mark it as filled. 
 
-##### Completing the Basic Activity Information
+#### Completing the Basic Activity Information
 
 **Title**
 
@@ -28,7 +28,6 @@ The narrative content may contain text for accurately recording less specific da
 
 This is for the person who should be contacted in respect to this project.
 
-
 **Participating Organization**
 
 A participating organisation is any organisation which gives or receives money within this Activity. They’re likely to be:
@@ -42,7 +41,7 @@ If the organisation publishes to IATI it will have an unique IATI organisation i
 If the reporting organisation plays a role in the activity it should be repeated here. One organisation may play more than one role (eg, funding and implementing): in such a case each role should be reported and the name of the organisation repeated.
 
 
-##### **Completing the Geopolitical Information**
+#### **Completing the Geopolitical Information**
 
 You are required to enter information on either the recipient country or recipient region. You are required to add a percentage. If the project takes place in just one country, then this will be 100%; if more than one, you should weigh the percentage accordingly.
 
@@ -64,7 +63,7 @@ A supranational geopolitical region that will benefit from this activity. For su
 
 Location refers to the sub-national geographical identification of the target locations of an activity. 
 
-##### **Completing the Classifications**
+#### **Completing the Classifications**
 
 **Sector Code**
 
@@ -75,4 +74,3 @@ From the drop down menu of sector codes choose one that most accurately describe
 **Policy Marker**
 
 It refers to a policy or theme addressed by the activity. This element was designed for the reporting of OECD DAC CRS policy markers (columns 20-23 and 28-31 of the CRS++ reporting format) but the vocabulary attribute allows it use by other (including local) systems. This element can be repeated for each policy marker.
-
