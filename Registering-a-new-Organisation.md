@@ -6,7 +6,7 @@ To start publishing information on your projects through AidStream, you will fir
 
 ![registration-form](https://cloud.githubusercontent.com/assets/8123056/14168842/3c55425e-f744-11e5-86b9-f1514e502013.png)
 
-## Organisation User Identifier
+#### Organisation User Identifier
 
 When completing the registration form, you will be asked for an **Organisation User Identifier**, which is the unique name given to each AidStream user in your organisation. When creating your **Organisation User Identifier**, we recommend that you use an abbreviation of your organisation’s name. For example if your organisation is 'Acme Bellus Foundation', your Organisation User Identifier should be 'abf', depending upon its availability. 
 
