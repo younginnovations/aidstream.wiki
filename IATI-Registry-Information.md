@@ -8,7 +8,7 @@ You will need to set up a user account and create a publisher account on [IATI P
 
 When creating an account on the IATI Registry, you will be asked to choose a Publishing ID. We recommend that you use the same identifier as you have specified on your AidStream account, as explained on the [Registering an organization userguide page here](https://github.com/younginnovations/aidstream-new/wiki). 
 
-1. Enter your IATI Registry information into AidStream
+2. Enter your IATI Registry information into AidStream
 
 Once you have created an account in the IATI Registry you will need to enter your Publisher ID and API Key into the AidStream setting page (see below).  
 
