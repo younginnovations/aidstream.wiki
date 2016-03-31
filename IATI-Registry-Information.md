@@ -1,6 +1,6 @@
 When you enter data on your organisations activities in AidStream, AidStream can automatically add your files to the [IATI Registry](http://iatiregistry.org/). To enable this to happen you need to firstly register as a user with the IATI Registry and then enter your IATI Registry details into AidStream’s **IATI Registry Information** setting page.
 
-1. Registering as a user with the [IATI Registry](iatiregistry.org)
+#### 1. Registering as a user with the [IATI Registry](iatiregistry.org)
 
 You will need to set up a user account and create a publisher account on [IATI Publisher Registry](http://www.iatiregistry.org/publisher) before you can configure your organisation's settings. Instructions on how to do this are on the [Registry website](http://www.iatiregistry.org/help).
 
@@ -8,7 +8,7 @@ You will need to set up a user account and create a publisher account on [IATI P
 
 When creating an account on the IATI Registry, you will be asked to choose a Publishing ID. We recommend that you use the same identifier as you have specified on your AidStream account, as explained on the [Registering an organization userguide page here](https://github.com/younginnovations/aidstream-new/wiki). 
 
-2. Enter your IATI Registry information into AidStream
+#### 2. Enter your IATI Registry information into AidStream
 
 Once you have created an account in the IATI Registry you will need to enter your Publisher ID and API Key into the AidStream setting page (see below).  
 
