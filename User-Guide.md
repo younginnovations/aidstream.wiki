@@ -1,4 +1,4 @@
-[[Creating a new Organisation]]
+[[Registering a new Organisation]]
 
 [[Initial Setup to start using AidStream]]
 * [[Creating Reporting Organisation | Reporting Organisation]]
