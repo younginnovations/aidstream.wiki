@@ -85,7 +85,7 @@ When filling out the CSV template, you will need to take note of the instruction
 
 **Activity status:** this field requires you to choose one of IATI’s codes that best describes the status of your activity, for example, whether it is currently being implemented or has been completed. All available codes describing your status can be found on the following [codelist](http://iatistandard.org/201/codelists/ActivityStatus/). **Please note:** You may only enter a numeric value (1 to 6) into this field.
 
-**Dates:** The **dates** are also expanded to multiple columns based on the [date type codelist here.](http://iatistandard.org/201/codelists/ActivityDateType/). You need to enter at least one of the planned or actual start dates to ensure that your activity is valid. 
+**Dates:** The **dates** are also expanded to multiple columns based on the [date type codelist here](http://iatistandard.org/201/codelists/ActivityDateType/). You need to enter at least one of the planned or actual start dates to ensure that your activity is valid. 
 
 **Participating organisation:** For the **participating organisation** field, you need to choose between the restricted options on the CSV template which are **‘funding’** or **‘implementing’**  to ensure your activity is valid. IAfter importing your activities, you have the option of manually entering an alternative [participating organisation](http://iatistandard.org/201/codelists/OrganisationRole/), type by using the activity's individual forms (see above).
 
