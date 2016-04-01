@@ -1,18 +1,20 @@
-Users with 2 roles are available publicly. They are:
+There are two types of users available on AidStream. They are:
 
-1. Organization Admin
-2. Organization User
+1. Organisation Admin
+2. Organisation User
 
-### 1. Organization Admin
-This user have right to use every functionality under the Organization. This user can add new users to the organization with any of **Add, Edit, Delete and Publish** permissions.
+### 1. Organisation Admin
 
-### 2. Organization User
-These users are created by **Organization Admin**. They can only access the application according the permissions granted by **Organization Admin**. Settings page won't available for these users.
+The Organisation Admin user has the right to use every functionality available under your Organisation. This user can add new users to the organisation with any of **Add, Edit, Delete and Publish** permissions.
 
-Unregistered Organization may create and login to their account with default Admin by following [Creating a new Organisation Guide](https://github.com/younginnovations/aidstream-new/wiki/Creating-a-new-Organisation).
+### 2. Organisation User
 
-### Creating Organization Users
-Admin should go to **Users list** page by clicking on **Users** in **Main Menu** to the left. On **User List** page click **Add a user** button to create new user under the organization.
+New Organisation users can be created by the **Organisation Admin**. They then can only access the application according the permissions granted by **Organisation Admin**. Please note the **Settings** page is not available for Organisation Users.
+
+Organisations not yet registered with AidStream can create an account with a default Admin by following our guidance on [registering a new Organisation](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation).
+
+### Creating Organisation Users
+To add new **Organisation Users**,the Organisation **Admin** should go to **Users list** page by clicking on **'Users'** in **Main Menu** to the left. On the **User List** page click **Add a user** button to create new user under the organisation.
 
 ![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876884/64b5733c-ed2f-11e5-8efc-e9ffbb22583a.jpeg)
 
