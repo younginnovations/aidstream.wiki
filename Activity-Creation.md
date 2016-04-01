@@ -8,8 +8,8 @@ Before you start creating activities, you must first enter your **Reporting Orga
  
 There are two ways to create an activity:
 
-#### 1. Form-based Entry - entering information on each activity manually
-#### 2. Bulk Activity Import - using a standardized template to enter information on more than one activity, saving you time.
+1. Form-based Entry - entering information on each activity manually
+2. Bulk Activity Import - using a standardized template to enter information on more than one activity, saving you time.
 
 ### 1. Form-based Entry
 
@@ -39,14 +39,26 @@ You may want to enter information on each of your organisation’s activities in
 
 ![Part of new Activity creation which you may change later](https://cloud.githubusercontent.com/assets/120488/13633994/f5eb2232-e61a-11e5-9f24-d2564da8e6c1.png)
 
-After activity creation, you will see **Reporting Organisation** and **Activity Identifier** being filled. Now you may start filling different fields of Activity. See information on [adding General Information to your Activities](https://github.com/younginnovations/aidstream-new/wiki/Adding-General-Information-to-Activity)
+#### Adding general information to your activity
+
+* After activity creation, you will see **Reporting Organisation** and **Activity Identifier** marked as completed on the right column under **‘Identification’** (see below). 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/13634065/504d4db8-e61b-11e5-9917-b7fad73c44e1.png)
 
-There's a basic workflow in place to ensure that your activity is valid and compliant to the IATI standard version that you are using in AidStream. In the publishing workflow, you will be prompted with different errors based on whether mandatory fields are present or not. Also if you have legacy data that have been migrated from the previous system, you might see strange kinds of errors based on how you have entered data in previous system. 
+* You are now ready to start entering information here to about your organisation’s activity. See our guidance on information on [adding General Information to your Activities](https://github.com/younginnovations/aidstream-new/wiki/Adding-General-Information-to-Activity).
+
+#### Publishing Workflow to support you
+
+To ensure that AidStream can publish your activity files in the [IATI Registry](http://www.iatiregistry.org/), AidStream has a basic workflow in place to check that your information is valid and compliant to the IATI Standard version that you are using in AidStream. For example, iIn the publishing workflow, you will be prompted with errors to alert you when mandatory fields are present.
+
+**Please note:** If you have data that has been migrated from AidStream's previous system, you may see errors that have occurred because of how you entered data in previous system. If you are unsure about how to respond to these error messages, please email AidStream `<a href="mailto:support@aidstream.org">support@aidstream.org</a>`.
+
+For a full description on AidStream's publishing workflow see our guidance page [here](https://github.com/younginnovations/aidstream-new/wiki/Publishing-Workflow).
 
 ### 2. Bulk Activity Import
-You can also import the activities directly into the system using standard csv template. There are only limited fields (see below) that you can import for now. These are minimum required fields for valid IATI activity file. 
+You can also save time by importing information about your organisation's activities directly into AidStream using our standard CSV template.
+
+As you will see, there are only limited fields (see below) that you can import information on for now(AidStream plans to add more fields in the future). These are the minimum fields required to create valid IATI activity files. 
 
 * Activity_Identifier
 * Activity_Title
@@ -65,16 +77,20 @@ You can also import the activities directly into the system using standard csv t
 * Recipient_Region
 * Sector_DAC_5Digit
 
-**Activity_Identifier** is the internal identifier of your activity. The system will automatically create iati-identifier - which is concatenation of your reporting-organisation-identifier and activity-identifier.
+When filling out the CSV template, you will need to take note of the instructions on the following fields:
 
-You see there are 4 different types of **description** - write under the one that's applicable for you or you may have all 4 types of descriptions. But you need at least one description for valid activity xml.
+**Activity_Identifier:** is the unique internal name of your activity (see above for guidance). The system will also automatically create an **iati-identifier** for your activities- which a combination of your reporting-organisation-identifier (that you created when you registered your organisation) and activity-identifier (see above for further guidance)
 
-**Activity status** requires one of the available [codelist](http://iatistandard.org/201/codelists/ActivityStatus/). So it takes only numeric value (1 to 6).
+**Description:** As you will see, there are 4 types of **description** in the CSV template and you will need to complete the description that  is most applicable for your activities. You may choose to complete all 4 types of descriptions if they are all relevant. However you must complete at least one description to ensure that your activity is valid.
 
-The **dates** are also expanded to multiple columns based on the [date type codelist](http://iatistandard.org/201/codelists/ActivityDateType/). You need to mention at least one of the planned or actual start date for the valid activity xml. 
+**Activity status:** this field requires you to choose one of IATI’s codes that best describes the status of your activity, for example, whether it is currently being implemented or has been completed. All available codes describing your status can be found on the following [codelist](http://iatistandard.org/201/codelists/ActivityStatus/). **Please note:** You may only enter a numeric value (1 to 6) into this field.
 
-For the **participating organisation**, the template includes only the funding and implementing roles as one of these are must for the activity to be valid. If you have other types of [participating organisation](http://iatistandard.org/201/codelists/OrganisationRole/), then you may enter those after importing activity with the use of forms. 
+**Dates:** The **dates** are also expanded to multiple columns based on the [date type codelist here.](http://iatistandard.org/201/codelists/ActivityDateType/). You need to enter at least one of the planned or actual start dates to ensure that your activity is valid. 
 
-You need to mention the codes from the [Countries codelist](http://iatistandard.org/201/codelists/Country/) in the **Recipient country**.
+**Participating organisation:** For the **participating organisation** field, you need to choose between the restricted options on the CSV template which are **‘funding’** or **‘implementing’**  to ensure your activity is valid. IAfter importing your activities, you have the option of manually entering an alternative [participating organisation](http://iatistandard.org/201/codelists/OrganisationRole/), type by using the activity's individual forms (see above).
 
-Similarly you may mention the codes from the [Regions codelist](http://iatistandard.org/201/codelists/Region/) under **Recipient region** column
+**Recipient country:** You need to choose an IATI code from the [Countries codelist here](http://iatistandard.org/201/codelists/Country/) when filling in the **Recipient country** fields.
+
+**Regional codelist:** You need to choose IATI code from the [Regions codelist here](http://iatistandard.org/201/codelists/Region/) when filling in the **Recipient region** field.
+
+For further guidance on creating activities see Adding General Information to Activity or, please email AidStream on [support@aidstream.org](mailto:support@aidstream.org).
