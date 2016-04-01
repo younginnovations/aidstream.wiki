@@ -51,7 +51,7 @@ You may want to enter information on each of your organisation’s activities in
 
 To ensure that AidStream can publish your activity files in the [IATI Registry](http://www.iatiregistry.org/), AidStream has a basic workflow in place to check that your information is valid and compliant to the IATI Standard version that you are using in AidStream. For example, iIn the publishing workflow, you will be prompted with errors to alert you when mandatory fields are present.
 
-**Please note:** If you have data that has been migrated from AidStream's previous system, you may see errors that have occurred because of how you entered data in previous system. If you are unsure about how to respond to these error messages, please email AidStream `<a href="mailto:support@aidstream.org">support@aidstream.org</a>`.
+**Please note:** If you have data that has been migrated from AidStream's previous system, you may see errors that have occurred because of how you entered data in previous system. If you are unsure about how to respond to these error messages, please email AidStream [support@aidstream.org](mailto:support@aidstream.org).
 
 For a full description on AidStream's publishing workflow see our guidance page [here](https://github.com/younginnovations/aidstream-new/wiki/Publishing-Workflow).
 
