@@ -38,7 +38,7 @@ You will see a message to confirm that your activity file is published in the IA
 
 If your activity could not be published to the registry, the an error message will be shown. 
 
-To see all the files that you have published, you can go to the **'published files'** section by clicking the link on the lfeft of the AIdStream page (see below).
+To see all the files that you have published, you can go to the **'published files'** section by clicking the link on the left of the AIdStream page (see below).
 
 ![](https://cloud.githubusercontent.com/assets/15105128/13876365/c8cf5bca-ed2b-11e5-98d4-2b3ce3938871.png)
 
