@@ -93,4 +93,6 @@ When filling out the CSV template, you will need to take note of the instruction
 
 **Regional codelist:** You need to choose IATI code from the [Regions codelist here](http://iatistandard.org/201/codelists/Region/) when filling in the **Recipient region** field.
 
+**Sector DAC 5Digit:** You need to choose IATI code from the [DAC 5 digit Sector](http://iatistandard.org/202/codelists/Sector/) when filling in the **Sector_DAC_5Digit** field. Please enter the code and not the name of the sector.
+
 For further guidance on creating activities see Adding General Information to Activity or, please email AidStream on [support@aidstream.org](mailto:support@aidstream.org).
