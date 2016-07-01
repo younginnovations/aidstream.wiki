@@ -32,7 +32,10 @@ Anyone would be able to browse through the activities published through AidStrea
 We plan to introduce the freemium model in AidStream to give better services to the paying users. This shouldn't affect the existing account holders on the features they are currently using. 
 
 #### 11. Integration with IATI Registry
-With integrated dashboard, we plan to bring in results from iatidashboard into the user's dashboard. 
+Users will be able to create the Registry Account directly through AidStream, without having to go to Registry.
+
+#### 12. Improved UI
+The current data entry UI will be improved.
 
 
 
