@@ -24,7 +24,6 @@ We plan to introduce the localised version of Aidstream in at least one language
 #### 8. Introduce Activity level Access
 With this feature, each activity can be given access to a particular users, so that the users will be able to update that particular activity only - unlike now where the users with edit access can update all the activities in their account.
 
-
 #### 9. AidStream Published Activity Browser
 Anyone would be able to browse through the activities published through AidStream. This would link to Organisation Public Page or Activity Public Page.
 
@@ -37,5 +36,6 @@ Users will be able to create the Registry Account directly through AidStream, wi
 #### 12. Improved UI
 The current data entry UI will be improved.
 
-
+#### 13. Improved Activity CSV Import
+The current Activity CSV import will be improved to mimic the current CSV converter, which will include number of major elements in the IATI. 
 
