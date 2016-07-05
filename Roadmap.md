@@ -37,4 +37,4 @@ Users will be able to create the Registry Account directly through AidStream, wi
 The current data entry UI will be improved for better usability. 
 
 #### 13. Improved Activity CSV Import
-The current Activity CSV import will be improved to mimic the current CSV converter, which will include number of major elements in the IATI. 
+The current Activity CSV import will be improved to mimic the current CSV converter (maintained by IATI secretariat), which will include number of major IATI elements.
