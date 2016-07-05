@@ -19,7 +19,7 @@ AidStream doesn't have its own activity view page for public. These will be link
 The results element has a complex structure, making the entry process difficult. The users will be able to import the results via CSV into the system
 
 #### 7. Localisation
-We plan to introduce the localised version of Aidstream in one language to start with. 
+We plan to introduce the localised version of Aidstream in at least one language (probably spanish) to start with. 
 
 #### 8. Introduce Activity level Access
 With this feature, each activity can be given access to a particular users, so that the users will be able to update that particular activity only - unlike now where the users with edit access can update all the activities in their account.
