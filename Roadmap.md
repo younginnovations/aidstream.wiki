@@ -38,3 +38,6 @@ The current data entry UI will be improved for better usability.
 
 #### 13. Improved Activity CSV Import
 The current Activity CSV import will be improved to mimic the current CSV converter (maintained by IATI secretariat), which will include number of major IATI elements.
+
+#### 14. Migrate all xml files and documents to Amazon S3
+
