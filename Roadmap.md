@@ -40,4 +40,8 @@ The current data entry UI will be improved for better usability.
 The current Activity CSV import will be improved to mimic the current CSV converter (maintained by IATI secretariat), which will include number of major IATI elements.
 
 #### 14. Migrate all xml files and documents to Amazon S3
+The XML files and documents uploaded to AidStream will be served from Amazon S3, which should ensure the high uptime of these files. 
+
+#### 15. Embed functionality
+Users will be able to embed the content like project details, visualisations, project list to their websites or other platforms. 
 
