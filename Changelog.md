@@ -1,8 +1,8 @@
 1. Improved activity workflow and publishing task.
 
-2. Show XML view and download functionality for any activity.
+2. Display XML view and download functionality for any activity.
 
-3. Show Activity-wise and organisation-wise changelog.
+3. Display Activity-wise and organisation-wise changelog.
 
 4. Improved Activity View Interface.
 
