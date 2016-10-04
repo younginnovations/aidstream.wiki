@@ -13,6 +13,6 @@
 
 [[IATI Version Upgrade]]
 
-[[Users Management]]
+[[User Management]]
 
 
