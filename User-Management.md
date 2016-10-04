@@ -1,11 +1,11 @@
 There are two types of accounts available on _AidStream_. They are:
 
-1. Admin Account
+1. Administrator Account
 2. User Account
 
-### 1. Admin Account
+### 1. Administrator Account
 
-An Admin account has full access to all permission levels. This means that a user with an Admin account can add new users to the organisation, assign and edit the permission settings on those user accounts.
+An Administrator(Admin) account has full access to all permission levels. This means that a user with an Admin account can add new users to the organisation, assign and edit the permission settings on those user accounts.
 
 ### 2. User Account
 
