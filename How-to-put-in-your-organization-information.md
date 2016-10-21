@@ -1,5 +1,5 @@
 
-**Once you access the settings page and click on the organization information tab, you get a list f information that you configure. The explanations for those fields are as follows:**
+**Once you access the settings page and click on the organization information tab, you get a list of information that you then configure. The explanations for those fields are as follows:**
  
 **organisation name** The name of the organisation,this can be changed later on. If the name is changed then the organisation and activity  file has to be republished to reflect the change in XML and registry.  (asked for in registration process)
 
