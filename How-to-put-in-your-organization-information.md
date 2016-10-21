@@ -12,7 +12,7 @@
 
 **organisation type:** The organisation type can also be changed from the organisation settings, again the problem might be that overall information might have to be republished. (asked for in registration process)
 
-**Address: **This can be changed in as per requiring in later stages (already asked for in registration process)
+**Address:** This can be changed in as per requiring in later stages (already asked for in registration process)
 
 **Country:** Changing the country changes the list of registering countries as well. Choose a country to which your organisation is registered to.
 
