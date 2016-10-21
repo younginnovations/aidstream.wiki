@@ -41,4 +41,10 @@ Transaction
 * Transaction Recipient Country Code
 * Transaction Recipient Region Code
 
+### Activity Defaults
+* Default Currency
+* Default Language
+* Humanitarian
+
+
 
