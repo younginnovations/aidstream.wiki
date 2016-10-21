@@ -4,8 +4,7 @@ An activity is a set of information describing each of your organization’s dev
 
 ## Creating an activity
 
-Before you start creating activities, you must first enter your **Reporting Organization Information** required on the settings page. Guidance on how to do this can be found [here](https://github.com/younginnovations/aidstream-new/wiki/Reporting-Organisation).
- 
+
 There are two ways to create an activity:
 
 1. Form-based Entry - entering information on each activity manually
