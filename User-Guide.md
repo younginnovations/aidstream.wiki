@@ -1,6 +1,6 @@
 [[How to register your organization on Aidstream]]
 
-[[Initial Setup to start using AidStream]]
+[[How to start with AidStream, initial setup]]
 * [[Creating Reporting Organisation | Reporting Organisation]]
 * [[IATI Registry Information]]
 
