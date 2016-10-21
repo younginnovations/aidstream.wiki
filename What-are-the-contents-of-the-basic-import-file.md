@@ -20,3 +20,8 @@
 * Sector Vocabulary - Multiple
 * Sector Code - Multiple
 * Sector Percentage - Multiple
+
+### Activity Defaults
+* Default Currency
+* Default Language
+* Humanitarian
