@@ -6,7 +6,7 @@ Once you have created an activity you can edit it in the activity panel. All the
 
 *not all options need to be filled, fill the details according to the activity. There are some mandatory information as well that have to be filled, this should be filled properly*
 
-### Basic activity information
+
 
 
 
