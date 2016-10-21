@@ -8,7 +8,7 @@
 * [[How to select element on activity checklist]]
 * [[What are default values?]]
 
-[[Activity Creation]]
+[[How to create a activity]]
 
 * [[Adding General Information to Activity]]
 * [[Publishing Workflow]]
