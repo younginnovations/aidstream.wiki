@@ -117,7 +117,6 @@ http://iatistandard.org/202/codelists/AidType/
 **Tied status**: Optional element to override the top-level default-tied-status element on a transaction-by-transaction basis if needed
 http://iatistandard.org/202/codelists/TiedStatus/
 
-### Publishing your activity/organization file 
 
 
 
