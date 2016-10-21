@@ -1,4 +1,4 @@
-# 1)Aidstream registration process
+# Aidstream registration process
 
 To start publishing information on your projects through AidStream, you will first need to register your organisation by following these steps:
 * On the AidStream homepage, click on the blue 'Get Started' button and complete the registration form to register your organisation on AidStream.
@@ -9,7 +9,7 @@ The registration process has been separated into three steps.
 * Administrator Information - In this step you will be asked to fill out the administrator user’s information. You will also have the option to add other users in this step.
 * Email Verification - This is the final step. You will have to verify the email address associated with the administrator user account to start using AidStream.
 
-### 1.1 Organisation information
+### 1 Organisation information
 
 ![register page one](https://cloud.githubusercontent.com/assets/22673432/19587326/567d8cd4-977d-11e6-82ce-6f5d0eda905c.png)
 
@@ -31,7 +31,7 @@ The registration process has been separated into three steps.
 
 After all the information is filled we move on to the next one which is the administrator information.
 
-###1.2 Administrator Information
+###2 Administrator Information
 
 ![register pg 2](https://cloud.githubusercontent.com/assets/22673432/19587512/797c49ae-977e-11e6-9b22-6389d32a328e.png)
 
@@ -50,7 +50,7 @@ In this step, you will have to fill out the following information of the adminis
 
 
 
-### 1.3 Adding additional users
+### Adding additional users
 
 ![register page 2 aditional user](https://cloud.githubusercontent.com/assets/22673432/19587573/11105d46-977f-11e6-865d-60701f0e4800.png)
 
@@ -62,7 +62,7 @@ AidStream supports multiple user accounts associated with an organisation accoun
 
 You will always have the option to create more users once you have registered your organisation account from the users section on the settings page.
 
-### 1.4 Email verification
+### 3 Email verification
 
 Once the forms are filled a verification email is sent to the email address. Once the email address has been verified, then only an email is sent to the secondary contact then the others users.
 
