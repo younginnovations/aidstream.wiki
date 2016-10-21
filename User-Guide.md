@@ -3,6 +3,8 @@
 [[How to start with AidStream, initial setup]]
 * [[Creating Reporting Organisation | Reporting Organisation]]
 * [[IATI Registry Information]]
+* [[How to put in your organization information]]
+* [[How to manage your publishing settings]]
 
 [[Activity Creation]]
 
