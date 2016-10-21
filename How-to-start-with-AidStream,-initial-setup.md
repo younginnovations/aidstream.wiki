@@ -1,0 +1,27 @@
+
+Once you have [registered](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation) your organisation on AidStream you can log into the AidStream website using your credentials. Once you log in, you will automatically be directed through AdiStream which should should give an insight into the website and how to operate it.
+
+The main configurations you will have to set up before starting AidStream can be done in the settings page. You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen.
+
+You will need to establish the settings for your organisation in the following categories: 
+
+* Organisation Information
+* Publishing settings
+* Activity elements checklist
+* Default values
+* Users
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
