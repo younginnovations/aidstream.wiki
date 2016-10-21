@@ -47,7 +47,10 @@ In this step, you will have to fill out the following information of the adminis
 
 **Secondary Contact at organisation:** The secondary contact at organisation is an important information on AidStream for a certain number of reasons. Mainly this comes in handy to recover the administrator account information if the administrator of the organisation account lose their login credential for various reasons such as when someone from the organisation leaves the organisation and there is no access to the organisation account and publishing activities stops.
 
-### Adding additional users
+
+
+
+### 1.3 Adding additional users
 
 ![register page 2 aditional user](https://cloud.githubusercontent.com/assets/22673432/19587573/11105d46-977f-11e6-865d-60701f0e4800.png)
 
@@ -58,6 +61,14 @@ AidStream supports multiple user accounts associated with an organisation accoun
 *  Permission: What permissions will the user have (publishing,editing,deleting….)
 
 You will always have the option to create more users once you have registered your organisation account from the users section on the settings page.
+
+### 1.4 Email verification
+
+Once the forms are filled a verification email is sent to the email address. Once the email address has been verified, then only an email is sent to the secondary contact then the others users.
+
+**During email verification, ‘Connect me’ link brings you to AidStream. **
+**For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
+**For other user account, you will be asked to set your password for your account.**
 
 
 
