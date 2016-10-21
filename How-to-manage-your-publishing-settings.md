@@ -1,4 +1,4 @@
-Once you access the settings page and click on the publishing settings tab, you get a list of information that you then  configure. The explanations for those fields are as follows:
+**Once you access the settings page and click on the publishing settings tab, you get a list of information that you then  configure. The explanations for those fields are as follows:**
 
 **Publisher ID:** For this process you will have to register at https://iatiregistry.org/user/register and go through their process for the ID
 
