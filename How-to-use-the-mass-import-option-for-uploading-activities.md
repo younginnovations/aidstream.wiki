@@ -1,0 +1,12 @@
+You can directly add an activity with the help of our CSV converter. On the top right hand side if you hover over Add an New Activity you will get two options to add manually or upload activity options. We have covered adding manually option in creating an activity section[link]. When you click on upload activity you will be directed the page(shown below) from where you will be able to upload activity CSV file.
+
+![aidstream uploading csv1](https://cloud.githubusercontent.com/assets/22673432/19592040/c3be1298-9799-11e6-912b-efdc9e43a06e.png)
+
+After you reach this page, go to ‘download activity template’ which should give you four download options. The options you will receive for downloading templates will be as follows.
+
+* Basic template: The basic template will contain the elements of basic field and activity default.
+* Other field template: will contain the elements of basic field, activity default and other fields.
+* Transaction template: Will contain element of basic field, activity default and transaction
+* Other field + transaction template: Will contain element of basic field, activity default, transaction and other fields.
+
+You can open the csv file and open it with excel or other similar application. Do not change the format of the file or add more cells. This will result in a failed upload. Once the file is downloaded you can expect these following elements in your spreadsheet
