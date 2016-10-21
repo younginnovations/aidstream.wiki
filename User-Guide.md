@@ -6,6 +6,7 @@
 * [[How to put in your organization information]]
 * [[How to manage your publishing settings]]
 * [[How to select element on activity checklist]]
+* [[What are default values?]]
 
 [[Activity Creation]]
 
