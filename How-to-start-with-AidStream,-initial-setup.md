@@ -5,6 +5,9 @@ The main configurations you will have to set up before starting AidStream can be
 
 You will need to establish the settings for your organisation in the following categories: 
 
+![settngs tab](https://cloud.githubusercontent.com/assets/22673432/19594941/351d8fb0-97a7-11e6-8eb3-ef4f5c36ce2f.png)
+
+
 * [Organisation Information](https://github.com/younginnovations/aidstream/wiki/How-to-put-in-your-organization-information)
 * Publishing settings
 * Activity elements checklist
