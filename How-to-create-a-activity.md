@@ -7,6 +7,6 @@ An activity is a set of information describing each of your organization’s dev
 
 There are two ways to create an activity:
 
-1. Form-based Entry - entering information on each activity manually
+1. [Form-based Entry](How to create an activity with AidStream (Form)) - entering information on each activity manually
 2. Bulk Activity Import - using a standardized template to enter information on more than one activity, saving you time.
 
