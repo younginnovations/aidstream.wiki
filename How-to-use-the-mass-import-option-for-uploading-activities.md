@@ -7,6 +7,6 @@ After you reach this page, go to ‘download activity template’ which should g
 * [Basic template](What are the contents of the basic import file): The basic template will contain the elements of basic field and activity default.
 * [Other field template](What are the contents of the other fields template for import): will contain the elements of basic field, activity default and other fields.
 * [Transaction template](What are the elements in the transaction template?): Will contain element of basic field, activity default and transaction
-* Other field + transaction template: Will contain element of basic field, activity default, transaction and other fields.
+* [Other field + transaction template](What are the elements of other field transaction template?): Will contain element of basic field, activity default, transaction and other fields.
 
 You can open the csv file and open it with excel or other similar application. Do not change the format of the file or add more cells. This will result in a failed upload. Once the file is downloaded you can expect these following elements in your spreadsheet
