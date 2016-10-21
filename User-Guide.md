@@ -1,4 +1,4 @@
-[[Registering a new Organisation]]
+[[How to register your organization on Aidstream]]
 
 [[Initial Setup to start using AidStream]]
 * [[Creating Reporting Organisation | Reporting Organisation]]
