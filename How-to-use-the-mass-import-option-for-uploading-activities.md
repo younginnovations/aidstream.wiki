@@ -11,7 +11,7 @@ After you reach this page, go to ‘download activity template’ which should g
 
 You can open the csv file and open it with excel or other similar application. Do not change the format of the file or add more cells. This will result in a failed upload. Once the file is downloaded you can expect these following elements in your spreadsheet
 
-Uploading 
+### Uploading 
 
-* [rules] (How to upload and work on the CSV file)
-* [uploading process] (How to upload and work on the CSV file)
+* [Rules] (How to upload and work on the CSV file)
+* [Uploading process] (How to upload and work on the CSV file)
