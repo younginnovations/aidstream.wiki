@@ -9,9 +9,9 @@ You will need to establish the settings for your organisation in the following c
 
 
 * [Organisation Information](https://github.com/younginnovations/aidstream/wiki/How-to-put-in-your-organization-information)
-* Publishing settings
-* Activity elements checklist
-* Default values
+* [Publishing settings] (How to manage your publishing settings)
+* [Activity elements checklist] (How to select element on activity checklist)
+* [Default values] (What are default values?)
 * Users
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
