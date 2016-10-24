@@ -13,15 +13,15 @@ The registration process has been separated into three steps.
 
 ![register page one](https://cloud.githubusercontent.com/assets/22673432/19587326/567d8cd4-977d-11e6-82ce-6f5d0eda905c.png)
 
-**organisation Name:** The name of your organisation which will be publishing the data. It has to be unique and should not have been used before in aidstream.
+**Organisation Name:** The name of your organisation which will be publishing the data. It has to be unique and should not have been used before in aidstream.
 
-**organisation name abbreviation:** A abbreviation is already generated based on the organisation name ( if org name = ‘example’ abv= ‘e’ and if org name = ‘exa mple’ abv= ‘em’). It is also possible to edit the abbreviation and make your own one. This abbreviation will be used to generate usernames for your organisation’s AidStream account holders. In rare cases the abbreviation can already be taken so it is preferred to make a unique one yourself. 
+**Organisation name abbreviation:** A abbreviation is already generated based on the organisation name ( if org name = ‘example’ abv= ‘e’ and if org name = ‘exa mple’ abv= ‘em’). It is also possible to edit the abbreviation and make your own one. This abbreviation will be used to generate usernames for your organisation’s AidStream account holders. In rare cases the abbreviation can already be taken so it is preferred to make a unique one yourself. 
 
-**organisation Type:** The type of organisation that you have, which can be chosen from a drop down menu that appears when you click it. Choose the type of organisation that your organisation can be categorized into.
+**Organisation Type:** The type of organisation that you have, which can be chosen from a drop down menu that appears when you click it. Choose the type of organisation that your organisation can be categorized into.
 
-**organisation address:** The official address of the organisation to be registered.
+**Organisation address:** The official address of the organisation to be registered.
 
-**organisation country:** This is the country that your organisation belongs to or is officially registered to.
+**Organisation country:** This is the country that your organisation belongs to or is officially registered to.
 
 **Organisation Registration agency:**  It is the  agency where the organization has been registered. The agencies are generated according to the country selected.
 
