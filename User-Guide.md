@@ -14,7 +14,7 @@
 [[How do i create an organization file?]]
 
 
-[[How do i publish my activity file or organization file?]]
+[[How do I publish my activity file or organization file?]]
 
 [[How do i manage my profile and users?]]
 
