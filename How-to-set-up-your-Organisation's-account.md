@@ -16,7 +16,7 @@ You will need to establish the settings for your organisation in the following c
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
 
-****[Back](User Guide)
+**[Back](User Guide)**
 
 
 
