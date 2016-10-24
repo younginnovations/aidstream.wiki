@@ -137,6 +137,6 @@ http://iatistandard.org/202/codelists/AidType/
 http://iatistandard.org/202/codelists/TiedStatus/
 
 
-
+**[back](How to create an activity)**
 
 
