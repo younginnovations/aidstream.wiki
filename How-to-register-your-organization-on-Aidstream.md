@@ -70,3 +70,4 @@ Once the forms are filled a verification email is sent to the email address. Onc
 **For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
 **For other user account, you will be asked to set your password for your account.**
 
+[Next, how to set up your Organisation's account](How to set up your Organisation's account)
