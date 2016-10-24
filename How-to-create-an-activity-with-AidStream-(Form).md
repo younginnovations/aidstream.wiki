@@ -26,6 +26,25 @@ http://iatistandard.org/202/codelists/ContactType/
 
 **Activity scope**: The best way to under stand what scope is to understand the different types  http://iatistandard.org/202/codelists/ActivityScope/
 
+### Basic activity information
+
+**Title of the project**:This can be found on the right hand side of the activity panel, once chosen you will have have to give the title for the activity. All projects have titles so give yours as well, this can be given in different languages. This is one of the mandatory parts of the activity creation process. The titles maybe be repeated for different languages.
+
+**Description**: Description is another mandatory part of the activity information. *Description type choose amongst the types of to describe your project. *Narrative, write what your project is going to be about. Multiple descriptions can be added but the type has to be changed/cannot be repeated.
+http://iatistandard.org/202/codelists/DescriptionType/
+
+**Activity status**:   This is the the status of the activity that has is being reported. The definition of the status can be found here  http://iatistandard.org/202/codelists/ActivityStatus/
+
+**Activity Date:** The activity date should be given and at minimum you should specify An actual start/planned start dates, this is the minimum requirement. Multiple dates can be mentioned which can be different.
+* Start dates, actual/planned should be mentioned
+* Either the start date or end date should exceed todays date
+
+**Contact info:** THis can be repeated as much as you want. To understand the different types you see it in 
+http://iatistandard.org/202/codelists/ContactType/
+
+**Activity scope:** The best way to under stand what scope is to understand the different types  http://iatistandard.org/202/codelists/ActivityScope/
+
+
 ### Participating organization
 
 **Organization role**:  Choose from four different types of roles
