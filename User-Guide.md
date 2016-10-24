@@ -11,7 +11,8 @@
 * [[How to use the mass import option for uploading activities]]
 * [[Publishing Workflow]]
 
-[[Organisation Data Creation]]
+[[How do i create an organization file?]]
+
 
 [[How do i publish my activity file/organization file?]]
 
@@ -25,3 +26,4 @@
 * [[Creating Reporting Organisation | Reporting Organisation]]
 * [[IATI Registry Information]]
 * [[How to put in your organization information]]
+[[Organisation Data Creation]]
