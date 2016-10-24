@@ -4,7 +4,7 @@ Once you have [registered](https://github.com/younginnovations/aidstream-new/wik
 The main configurations that you will have to set up (listed below) are on the settings page, to be able to start publishing from AidStream.
 
 * [Publishing settings](How to manage your publishing settings)
-* [Elements checklist](How to select element on activity checklist)
+* [Activity Elements checklist](How to select element on activity checklist)
 * [Default values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 
 ## Settings
