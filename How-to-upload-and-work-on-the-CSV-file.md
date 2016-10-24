@@ -21,3 +21,4 @@ If your file has been made correctly then it ends up in the valid section. Now y
 
 The reason why your upload is invalid will also be shown, implement the changes and upload the file again and get a valid file for import.
 
+**[back](How to use the mass import option for uploading activities)**
