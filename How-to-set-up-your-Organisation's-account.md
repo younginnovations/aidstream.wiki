@@ -7,9 +7,9 @@ The main configurations that you will have to set up (listed below) are on the s
 * [Activity Elements checklist](How to select element on activity checklist)
 * [Default values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 
-## Settings
+## How to edit your organisation's account settings
 
-You can access the settings page by clicking on **Settings** on the sidebar menu located on the left hand side of the screen. You can edit your settings according to your needs when wanted. The main settings options are divided among 5 different pages.
+You can find all your organisation's account settings under the **Settings** page. You can get to the **Settings** page from the sidebar menu located on the left hand side of the screen. The main settings options are divided among 5 different pages.
 
 ![Settings tab](https://cloud.githubusercontent.com/assets/22673432/19594941/351d8fb0-97a7-11e6-8eb3-ef4f5c36ce2f.png)
 
