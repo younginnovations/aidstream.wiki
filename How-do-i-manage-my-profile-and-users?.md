@@ -12,7 +12,7 @@ Access the 'My profile' page by clicking on button on the top right hand side. A
 
 The profile page also contains the secondary contact information which is only available to the users with administrator level permission to view and edit.
 
-![myprofile](https://cloud.githubusercontent.com/assets/22673432/19633421/38fb0adc-99d1-11e6-9c61-661005c98acc.png)
+![aidstream profile rakesh](https://cloud.githubusercontent.com/assets/22673432/19633430/65fea494-99d1-11e6-99d8-a0dedacd86a4.png)
 
 
 On the profile page, you will find the options to:
