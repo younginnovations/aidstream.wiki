@@ -15,6 +15,8 @@
 
 [[Organisation Data Creation]]
 
+[[How do i manage my profile and users?]]
+
 [[IATI Version Upgrade]]
 
 [[User Management]]
