@@ -1,9 +1,6 @@
 [[How to register your organization on Aidstream]]
 
 [[How to start with AidStream, initial setup]]
-* [[Creating Reporting Organisation | Reporting Organisation]]
-* [[IATI Registry Information]]
-* [[How to put in your organization information]]
 * [[How to manage your publishing settings]]
 * [[How to select element on activity checklist]]
 * [[What are default values?]]
@@ -26,3 +23,6 @@
 [[User Management]]
 
 
+* [[Creating Reporting Organisation | Reporting Organisation]]
+* [[IATI Registry Information]]
+* [[How to put in your organization information]]
