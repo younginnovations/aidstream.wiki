@@ -1,9 +1,14 @@
 
-Once you have [registered](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation) your organisation on AidStream you can log into the AidStream website using your credentials. Once you log in, you will automatically be directed through AdiStream which should should give an insight into the website and how to operate it.
+Once you have [registered](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation) your organisation on AidStream you can log into the AidStream website using your credentials. Once you log in, you will automatically be directed through AidStream which should should give an insight into the website and how to operate it.
 
-The main configurations you will have to set up before starting AidStream can be done in the settings page. You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen.
+The main configurations you will have to set up before starting AidStream can be done in the settings page. When you log int AidStream you will be directed into the settings page where you will have to put in the following information to get started.
 
-You will need to establish the settings for your organisation in the following categories: 
+* [Publishing settings](How to manage your publishing settings)
+* [Elements checklist](How to select element on activity checklist)
+* [Default values](What are default values?)
+
+
+You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen. You can edit your settings according to your needs when want. The main settings options are divided among 5 different pages.
 
 ![settngs tab](https://cloud.githubusercontent.com/assets/22673432/19594941/351d8fb0-97a7-11e6-8eb3-ef4f5c36ce2f.png)
 
