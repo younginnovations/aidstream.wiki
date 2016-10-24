@@ -8,4 +8,6 @@
 
 **Automatic publishing:** Whether or not to automatically publish your activities to the IATI registry once an activity is published within AidStream. By default, AidStream does not publish your activities to the IATI registry.
 
+[How do i register to IATI?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
+
 **[Back](How to set up your Organisation's account)**
