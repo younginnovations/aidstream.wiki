@@ -22,6 +22,7 @@ You can access the Settings page by clicking on Settings on the sidebar menu loc
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
 
 [Next, How to create an activity](How to create an activity)
+
 **[Back](User Guide)**
 
 
