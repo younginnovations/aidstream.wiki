@@ -10,6 +10,8 @@
 
 [[How to create a activity]]
 
+* [[How to create an activity with AidStream (Form)]]
+* [[How to use the mass import option for uploading activities]]
 * [[Adding General Information to Activity]]
 * [[Publishing Workflow]]
 
