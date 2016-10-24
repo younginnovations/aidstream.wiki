@@ -19,3 +19,5 @@
 **organisation registration agency:** Select the type of agency your organisation is registered to. This changes based on the country selected. (already asked for in registration process)
 
 **Registration number:** Has been explained in registration process.(Def:A number that has been given to an organisation by an official registry of organisations (for example, a national company registrar, or drawn from a government register of charities). (already asked for in the registration process)
+
+**[Back](How to set up your Organisation's account)**
