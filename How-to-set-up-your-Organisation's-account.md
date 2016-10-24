@@ -8,7 +8,7 @@ The main configurations you will have to set up before starting AidStream can be
 * [Default values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 
 
-You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen. You can edit your settings according to your needs when want. The main settings options are divided among 5 different pages.
+You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen. You can edit your settings according to your needs when wanted. The main settings options are divided among 5 different pages.
 
 ![settngs tab](https://cloud.githubusercontent.com/assets/22673432/19594941/351d8fb0-97a7-11e6-8eb3-ef4f5c36ce2f.png)
 
