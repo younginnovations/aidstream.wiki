@@ -16,3 +16,5 @@ Default flow type: Whether the activity is funded by Official Development Assist
 **Default tied status:** Whether the aid is untied, tied, or partially tied. This element specifies a default for all the activity’s financial transactions; it can be overridden at the individual transaction level.If an activity is partially tied it is recommended that tied and untied commitments are reported as separate transactions and that transaction/tied-status is used to classify them.
 
 **Humanitarian:** To specify whether the organisation is a humanitarian organisation or not.
+
+**[Back](How to set up your Organisation's account)**
