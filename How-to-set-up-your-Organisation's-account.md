@@ -5,7 +5,7 @@ The main configurations you will have to set up before starting AidStream can be
 
 * [Publishing settings](How to manage your publishing settings)
 * [Elements checklist](How to select element on activity checklist)
-* [Default values](What are default values?)
+* [Default values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 
 
 You can access the Settings page by clicking on Settings on the sidebar menu located on the left hand side of the screen. You can edit your settings according to your needs when want. The main settings options are divided among 5 different pages.
@@ -16,7 +16,7 @@ You can access the Settings page by clicking on Settings on the sidebar menu loc
 * [Organisation Information](https://github.com/younginnovations/aidstream/wiki/How-to-put-in-your-organization-information)
 * [Publishing settings] (How to manage your publishing settings)
 * [Activity elements checklist] (How to select element on activity checklist)
-* [Default values] (What are default values?)
+* [Default values] (https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 * [Users](https://github.com/younginnovations/aidstream/wiki/How-do-i-manage-my-profile-and-users%3F#managing-users)
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
