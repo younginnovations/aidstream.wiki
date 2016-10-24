@@ -15,6 +15,8 @@
 
 [[Organisation Data Creation]]
 
+[[How do i publish my activity file/organization file?]]
+
 [[How do i manage my profile and users?]]
 
 [[IATI Version Upgrade]]
