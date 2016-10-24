@@ -1,6 +1,6 @@
 ## My Profile
 
-The profile page shows your account’s information,
+Access the 'My profile' page by clicking on button on the top right hand side. A slide option should pop up which gives two options; either to logout or go to My profile. Once you access the profile page you can see your account’s information,
 
 1. First/Last Name
 1. Username
