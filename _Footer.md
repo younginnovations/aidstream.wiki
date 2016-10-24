@@ -1,1 +1,1 @@
-[Back to UserGuide](https://github.com/younginnovations/aidstream-new/wiki/User-Guide)
+[Back to User Guide](https://github.com/younginnovations/aidstream-new/wiki/User-Guide)
