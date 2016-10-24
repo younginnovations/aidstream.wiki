@@ -12,7 +12,7 @@ You will need to establish the settings for your organisation in the following c
 * [Publishing settings] (How to manage your publishing settings)
 * [Activity elements checklist] (How to select element on activity checklist)
 * [Default values] (What are default values?)
-* Users
+* [Users](https://github.com/younginnovations/aidstream/wiki/How-do-i-manage-my-profile-and-users%3F#managing-users)
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
 
