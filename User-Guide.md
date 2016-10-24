@@ -1,6 +1,6 @@
 [[How to register your organization on Aidstream]]
 
-[[How to start with AidStream, initial setup]]
+[[How to set up your Organisation's account]]
 * [[How to manage your publishing settings]]
 * [[How to select element on activity checklist]]
 * [[What are default values?]]
