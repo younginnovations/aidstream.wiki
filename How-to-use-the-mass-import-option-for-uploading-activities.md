@@ -15,3 +15,6 @@ You can open the csv file and open it with excel or other similar application. D
 
 * [Rules] (How to upload and work on the CSV file)
 * [Uploading process] (How to upload and work on the CSV file)
+
+
+**[back](How to create an activity)**
