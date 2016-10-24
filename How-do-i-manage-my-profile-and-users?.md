@@ -61,3 +61,5 @@ You can change the permissions of these users according to what you want.
 ### Delete user
 It is also possible to delete users which were mistakenly created or for any other reasons.
 
+**[How to set up your Organisation's account](How to set up your Organisation's account)**
+
