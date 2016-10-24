@@ -10,6 +10,12 @@ There are two ways to create an activity:
 1. [Form-based Entry](How to create an activity with AidStream (Form)) - entering information on each activity manually
 2. [Bulk Activity Import](How to use the mass import option for uploading activities) - using a standardized template to enter information on more than one activity, saving you time.
 
+
+
+
+
+
+
 **[Next, How do i create an organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-i-create-an-organization-file%3F)**
 
 **[How do i publish my activity file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)**
