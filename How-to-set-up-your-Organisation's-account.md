@@ -23,13 +23,4 @@ You can access the settings page by clicking on **Settings** on the sidebar menu
 
 [Next, How to create an activity](How to create an activity)
 
-**[Back](User Guide)**
-
-
-
-
-
-
-
-
-
+**[Back to User Guide](User Guide)**
