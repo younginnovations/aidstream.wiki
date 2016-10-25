@@ -25,7 +25,3 @@
 [[User Management]]
 
 
-* [[Creating Reporting Organisation | Reporting Organisation]]
-* [[IATI Registry Information]]
-* [[How to put in your organization information]]
-[[Organisation Data Creation]]
