@@ -16,4 +16,10 @@ What ever you check or un check will be either added or removed from the activit
 * Budget
 * Transaction
 
-**[How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
+**[Next: What are default values?](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)**
+
+**[Back:How to manage your publishing settings](https://github.com/younginnovations/aidstream/wiki/How%20to%20manage%20your%20publishing%20settings)**
+
+
+
+**[Back: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
