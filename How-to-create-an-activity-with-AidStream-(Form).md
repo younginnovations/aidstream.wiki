@@ -133,5 +133,5 @@ http://iatistandard.org/202/codelists/TiedStatus/
 
 **[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
 
-**[To: How do i duplicate an activity?](How do i duplicate an activity?)**
+**[To: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
