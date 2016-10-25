@@ -23,7 +23,6 @@ The activities being uploaded have to be unique, you can't upload the same activ
 * When use the CSV file you can use multiple rows for the same activity by using the method shown in the picture. By leaving space between two activities you can allocate more cells for an activity.
 * Point to be noted: Dates should be in the format yy/mm/dd
 
-### Uploading activities
 
 ![csv importer uploadetc](https://cloud.githubusercontent.com/assets/22673432/19595884/a7434392-97ab-11e6-941d-75f476432f7f.png)
 
