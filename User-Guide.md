@@ -1,15 +1,17 @@
-[[How to register your organization on Aidstream]]
+1. [[How to register your organization on Aidstream]]
 
-[[How to set up your Organisation's account]]
-* [[How to manage your publishing settings]]
-* [[How to select element on activity checklist]]
-* [[What are default values?]]
+2. [[How to set up your Organisation's account]]
+ 1.  [[How to manage your publishing settings]]
+ 2.  [[How to select element on activity checklist]]
+ 3.  [[What are default values?]]
 
-[[How to create an activity]]
-
-* [[How to create an activity with AidStream (Form)]]
-* [[How to use the mass import option for uploading activities]]
-* [[Publishing Workflow]]
+3. How to manage your activities
+   1. [[How to create an activity]]
+       * [[How to create an activity with AidStream (Form)]]
+       * [[How to use the mass import option for uploading activities]]
+   1. How to duplicate an activty?
+   1. How to edit/delete activity?
+   1. How to overide activity default?
 
 [[How do i create an organization file?]]
 
