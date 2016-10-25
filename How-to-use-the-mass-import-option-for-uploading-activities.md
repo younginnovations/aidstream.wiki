@@ -35,9 +35,10 @@ If your file has been made correctly then it ends up in the valid section. Now y
 
 The reason why your upload is invalid will also be shown, implement the changes and upload the file again and get a valid file for import.
 
+**[Next: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
 **[Back:How to create an activity](How to create an activity)**
 
 **[View creating an activity with AidStream/Form to understand all the elements](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-%28Form%29)**
 
-**[To: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
+
