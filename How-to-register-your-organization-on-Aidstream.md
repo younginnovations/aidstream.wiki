@@ -13,7 +13,7 @@ The registration process has been separated into three steps.
 
 ![register page one](https://cloud.githubusercontent.com/assets/22673432/19587326/567d8cd4-977d-11e6-82ce-6f5d0eda905c.png)
 
-**Organisation Name:** The name of your organisation which will be publishing the data. It has to be unique and should not have been used before in aidstream.
+**Organisation Name:** The name of your organisation which will be publishing the data. It has to be unique and should not have been used before on AidStream.
 
 **Organisation name abbreviation:** A abbreviation is already generated based on the organisation name ( if org name = ‘example’ abv= ‘e’ and if org name = ‘exa mple’ abv= ‘em’). It is also possible to edit the abbreviation and make your own one. This abbreviation will be used to generate usernames for your organisation’s AidStream account holders. In rare cases the abbreviation can already be taken so it is preferred to make a unique one yourself. 
 
