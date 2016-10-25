@@ -6,7 +6,9 @@ You will need to first set up an IATI user account and then create a publisher a
 
 **Publisher ID**
 
-When creating an account on the IATI Registry, you will be asked to choose a Publisher ID. We recommend that you use the same identifier you have specified when setting up your AidStream account, as explained on the Registering an organisation userguide page here.
+When creating an account on the IATI Registry, you will be asked to choose a Publisher ID. We recommend that you use the same identifier you have specified when setting up your AidStream account, as explained on the Registering an organisation userguide page [here](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream#organisation-information).
+
+
 
 **Enter your new IATI Registry information into AidStream**
 
