@@ -9,7 +9,7 @@
 
 ![publishing settings21](https://cloud.githubusercontent.com/assets/22673432/19672776/2706efb2-9a99-11e6-971b-8688db187262.png)
 
-**Unsegmented/segmented publishing:** To choose whether to publish segment file(s) according to country or region or to publish the file in an unsegmented format to the IATI registry. By default, AidStream publishes unsegmented file to the IATI registry.
+**Unsegmented/segmented publishing:** To choose whether to publish segmented file(s) according to country or region or to publish the file in an unsegmented format to the IATI registry. By default, AidStream publishes unsegmented file to the IATI registry.
 
 **Automatic publishing:** Whether or not to automatically publish your activities to the IATI registry once an activity is published within AidStream. By default, AidStream does not publish your activities to the IATI registry.
 
