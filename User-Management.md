@@ -38,7 +38,11 @@ When the form opens you will find the following user information to be added;
 
 **Password:** the password that the new user will be using 
 
-**Permission:** You can select from a list of permissions for the users. (1) Viewer: The user can only look at the data and the information but cannot edit it. (2) Publisher: The user can add new entries, edit new entries, delete entries and publish them as activities. (3) Editor: The user can only add and edit activities (or entries to the activity). (4) Admin: This user has all the privileges.
+**Permission:** You can select from a list of permissions for the users. 
+* Viewer: The user can only look at the data and the information but cannot edit it.
+* Publisher: The user can add new entries, edit new entries, delete entries and publish them as activities.
+* Editor: The user can only add and edit activities (or entries to the activity).
+* Admin: This user has all the privileges.
 
 ![chnge permission 2](https://cloud.githubusercontent.com/assets/22673432/19633507/41dd44ac-99d2-11e6-8237-4bada10f0801.png)
 
