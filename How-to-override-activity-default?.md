@@ -10,6 +10,6 @@
 
 **The pre-defined default values set at the organisational level will now be overridden for this project, replaced by the new values you have set.**
 
-**[Next: How do i create an organization file?](How do i create an organization file?)**
+**[Next: How do i create an organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-i-create-an-organization-file%3F)**
 
 **[Back: How to manage your activities](How to manage your activities)**
