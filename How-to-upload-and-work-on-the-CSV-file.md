@@ -22,3 +22,5 @@ If your file has been made correctly then it ends up in the valid section. Now y
 The reason why your upload is invalid will also be shown, implement the changes and upload the file again and get a valid file for import.
 
 **[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
+
+**[View creating an activity with AidStream/Form to understand all the elements](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-%28Form%29)**
