@@ -21,5 +21,9 @@
 * Editing organisation is practically the same as editing an activity
 * Access the organization page from the left hand side
 * Organization editing will also need republishing
+
+**[Next:How to override activity default?](https://github.com/younginnovations/aidstream/wiki/How-to-override-activity-default%3F)**
+
+**[Back:How to manage your activities](How to manage your activities)**
  
 
