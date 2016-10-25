@@ -20,6 +20,5 @@ There are two ways to create an activity:
 
 **[Next, How do i create an organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-i-create-an-organization-file%3F)**
 
-**[How do i publish my activity file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)**
+**[Back: How to manage your activities](How to manage your activities)**
 
-**[back](User Guide)**
