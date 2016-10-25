@@ -12,4 +12,4 @@
 
 **[Next: How do i create an organization file?](How do i create an organization file?)**
 
-**[Back:How to manage your activities](How to manage your activities)**
+**[Back: How to manage your activities](How to manage your activities)**
