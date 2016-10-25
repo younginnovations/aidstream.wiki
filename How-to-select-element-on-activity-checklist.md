@@ -2,6 +2,9 @@ The activity elements checklists consist a number of elements which can be check
 
 What ever you check or un check will be either added or removed from the activity form. Ticking an element results in there being more elements to work on.
 
+![activity hecklist](https://cloud.githubusercontent.com/assets/22673432/19672546/4c12aabe-9a97-11e6-9c12-707af1461d25.png)
+
+
 **The mandatory elements are:**
 * Title
 * Description
@@ -13,4 +16,4 @@ What ever you check or un check will be either added or removed from the activit
 * Budget
 * Transaction
 
-**[Back](How to set up your Organisation's account)**
+**[Back to How to set up your Organisation's account](How to set up your Organisation's account)**
