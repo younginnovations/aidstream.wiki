@@ -22,6 +22,6 @@
 
 **Registration number:** Has been explained in registration process.(Def:A number that has been given to an organisation by an official registry of organisations (for example, a national company registrar, or drawn from a government register of charities). (already asked for in the registration process)
 
-**[NextPublishing settings:](https://github.com/younginnovations/aidstream/wiki/How%20to%20manage%20your%20publishing%20settings)**
+**[Next:Publishing settings](https://github.com/younginnovations/aidstream/wiki/How%20to%20manage%20your%20publishing%20settings)**
 
 **[Back: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
