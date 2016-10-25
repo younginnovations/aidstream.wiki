@@ -1,30 +1,18 @@
 When you first start with the activity it takes you to the setting page where it opens up the activity elements checklist. This menu has been explained above. You can start with the default elements.Or if you want your file to be in more detail you can click on more elements to be included.
 
+![create hacktivity](https://cloud.githubusercontent.com/assets/22673432/19676563/c12fb022-9ab4-11e6-8837-57a0fa0f6f40.png)
+
+
 **Activity Identifier:** This is the first thing that is asked after all the fields you require have been selected. The identifier add’s onto your organisation identifier and is auto generated based on what you put into the identifier. It is always advised for first timers to look in the registry to get a idea of how things are done. 
 
 Once you have created an activity you can edit it in the activity panel. All the created activities show up here. If you click on an activity the page shows the details that have been put into the activity. At the beginning there is limited information. To put in more information use the panel on the right hand side to put in information.
 
 *not all options need to be filled, fill the details according to the activity. There are some mandatory information as well that have to be filled, this should be filled properly*
 
+![aidstream activity data](https://cloud.githubusercontent.com/assets/22673432/19676379/d3dbf1aa-9ab3-11e6-805c-a03dc07e0cee.png)
 
+**Whenever you have filled out information the tab on the left hand side with the elements will have a green tick on it. This means that you have filled it and can towards other fields.**
 
-
-
-**Title of the project**:This can be found on the right hand side of the activity panel, once chosen you will have have to give the title for the activity. All projects have titles so give yours as well, this can be given in different languages. This is one of the mandatory parts of the activity creation process. The titles maybe be repeated for different languages.
-
-**Description**: Description is another mandatory part of the activity information. *Description type choose amongst the types of to describe your project. *Narrative, write what your project is going to be about. Multiple descriptions can be added but the type has to be changed/cannot be repeated.
-http://iatistandard.org/202/codelists/DescriptionType/
-
-**Activity status**:   This is the the status of the activity that has is being reported. The definition of the status can be found here  http://iatistandard.org/202/codelists/ActivityStatus/
-
-**Activity Date**: The activity date should be given and at minimum you should specify An actual start/planned start dates, this is the minimum requirement. Multiple dates can be mentioned which can be different.
-Start dates, actual/planned should be mentioned
- Either the start date or end date should exceed todays date
-
-**Contact info**: THis can be repeated as much as you want. To understand the different types you see it in 
-http://iatistandard.org/202/codelists/ContactType/
-
-**Activity scope**: The best way to under stand what scope is to understand the different types  http://iatistandard.org/202/codelists/ActivityScope/
 
 ### Basic activity information
 
@@ -135,6 +123,10 @@ http://iatistandard.org/202/codelists/AidType/
 
 **Tied status**: Optional element to override the top-level default-tied-status element on a transaction-by-transaction basis if needed
 http://iatistandard.org/202/codelists/TiedStatus/
+
+![ooqiiq](https://cloud.githubusercontent.com/assets/22673432/19676605/048189ea-9ab5-11e6-8994-121dbdf29214.png)
+
+**If you are missing any information when you try to complete your activity draft it will show up. Make the corrects and complete the draft.**
 
 
 **[back](How to create an activity)**
