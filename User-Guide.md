@@ -5,7 +5,7 @@
  2.  [[How to select element on activity checklist]]
  3.  [[What are default values?]]
 
-3. How to manage your activities
+3. [[How to manage your activities]]
    1. [[How to create an activity]]
        * [[How to create an activity with AidStream (Form)]]
        * [[How to use the mass import option for uploading activities]]
