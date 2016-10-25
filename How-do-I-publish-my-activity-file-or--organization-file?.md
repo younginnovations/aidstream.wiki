@@ -20,7 +20,7 @@ If there are some error’s and some of the files have to be updated in AidStrea
 
 **Publishing errors**
 
-Sometimes when you are re-editing and publishing information or in general you are publishing information AidStream may not allow you t do so. In these cases it is preferred that you contact us at info@AidStream.org and in these cases just be patient your problem should be fixed in a couple of days.
+Sometimes when you are re-editing and publishing information or in general you are publishing information AidStream may not allow you t do so. In these cases it is preferred that you contact us at info@aidstream.org and in these cases just be patient your problem should be fixed in a couple of days.
 
 **[Next: How do i manage my profile ?](https://github.com/younginnovations/aidstream/wiki/How-do-i-manage-my-profile-%3F)**
 
