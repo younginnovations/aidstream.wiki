@@ -56,6 +56,7 @@ You can change the permissions of these users according to what you want.
 ### Delete user
 It is also possible to delete users which were mistakenly created or for any other reasons.
 
-**[How to set up your Organisation's account to start publishing to IATI registry](https://github.com/younginnovations/aidstream/wiki/How-to-set-up-your-Organisation%27s-account-to-start-publishing-to-IATI-registry)**
+**[Next: How to manage your activities](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-activities)**
 
-**[How to manage your activities](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-activities)**
+**[Back: How to set up your Organisation's account to start publishing to IATI registry](https://github.com/younginnovations/aidstream/wiki/How-to-set-up-your-Organisation%27s-account-to-start-publishing-to-IATI-registry)**
+
