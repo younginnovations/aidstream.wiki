@@ -17,4 +17,8 @@ Default flow type: Whether the activity is funded by Official Development Assist
 
 **Humanitarian:** To specify whether the organisation is a humanitarian organisation or not.
 
-**[How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
+**[Next: Managing Users](https://github.com/younginnovations/aidstream/wiki/Managing-Users)**
+
+**[Back:How to select element on activity checklist](https://github.com/younginnovations/aidstream/wiki/How%20to%20select%20element%20on%20activity%20checklist)**
+
+**[Back: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
