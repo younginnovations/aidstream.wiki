@@ -17,4 +17,4 @@ Default flow type: Whether the activity is funded by Official Development Assist
 
 **Humanitarian:** To specify whether the organisation is a humanitarian organisation or not.
 
-**[Back to How to set up your Organisation's account](How to set up your Organisation's account)**
+**[How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
