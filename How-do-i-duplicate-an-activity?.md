@@ -17,4 +17,7 @@ The duplicated project/activity will contain all the information from the origin
  * Disbursement
  * Expenditure
  * Incoming Funds
+**[Back: How to manage your activities](How to manage your activities)**
+
+**[Next: How to edit/delete activity?](How to edit/delete activity?)**
 
