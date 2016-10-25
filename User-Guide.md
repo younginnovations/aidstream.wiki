@@ -18,7 +18,7 @@
 
 [How do I publish my activity file or organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)
 
-[[How do i manage my profile and users?]]
+[[How do i manage my profile?]]
 
 [How do I register to IATI?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
