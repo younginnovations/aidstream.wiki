@@ -66,8 +66,7 @@ You will always have the option to create more users once you have registered yo
 
 Once the forms are filled a verification email is sent to the email address. Once the email address has been verified, then only an email is sent to the secondary contact then the others users.
 
-**During email verification, ‘Connect me’ link brings you to AidStream. **
-**For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
+**During email verification, ‘Connect me’ link brings you to AidStream. For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
 **For other user account, you will be asked to set your password for your account.**
 [Click here to understand the process of registering to IATI](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
