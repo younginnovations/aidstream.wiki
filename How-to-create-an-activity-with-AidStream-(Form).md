@@ -130,6 +130,8 @@ http://iatistandard.org/202/codelists/TiedStatus/
 
 
 **[Back:How to create an activity](How to create an activity)**
+
 **[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
+
 **[To: How do i duplicate an activity?](How do i duplicate an activity?)**
 
