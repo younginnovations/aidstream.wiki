@@ -69,9 +69,9 @@ Once the forms are filled a verification email is sent to the email address. Onc
 **During email verification, ‘Connect me’ link brings you to AidStream. **
 **For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
 **For other user account, you will be asked to set your password for your account.**
+[Click here to understand the process of registering to IATI](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
+
 
 [Next, how to set up your Organisation's account](How to set up your Organisation's account)
 
-[How do I register to IATI?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
-[back] (User Guide)
