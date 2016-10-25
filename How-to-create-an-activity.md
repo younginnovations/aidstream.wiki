@@ -4,6 +4,8 @@ An activity is a set of information describing each of your organization’s dev
 
 ## Creating an activity
 
+![activity creation](https://cloud.githubusercontent.com/assets/22673432/19674618/ff212d7c-9aa8-11e6-81f7-1c7c1a4b1925.png)
+
 
 There are two ways to create an activity:
 
