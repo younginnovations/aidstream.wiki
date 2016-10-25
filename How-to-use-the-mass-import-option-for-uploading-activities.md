@@ -17,4 +17,8 @@ You can open the csv file and open it with excel or other similar application. D
 * [Uploading process] (How to upload and work on the CSV file)
 
 
-**[back](How to create an activity)**
+**[Back:How to create an activity](How to create an activity)**
+
+**[Creating an activity with AidStream/Form](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-%28Form%29)**
+
+**[To: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
