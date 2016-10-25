@@ -16,4 +16,4 @@ What ever you check or un check will be either added or removed from the activit
 * Budget
 * Transaction
 
-**[Back to How to set up your Organisation's account](How to set up your Organisation's account)**
+**[How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
