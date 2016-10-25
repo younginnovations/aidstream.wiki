@@ -15,26 +15,41 @@ When an organisation initially registers with AidStream, the person who sets up 
 
 ### Creating User Accounts
 
-To add new users to an organisation's AidStream account, the organisation's **Admin User** should go to the **User List** page by clicking on **'Users'** in the **Main Menu** to the left. Once on the **User List** page, click the **Add a User** button to create a new user account for your organisation.
+The users section of the settings page, lists all the user accounts associated with the organisation account. Only the users with the administrator level permission can add users and edit user information.
 
-![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876884/64b5733c-ed2f-11e5-8efc-e9ffbb22583a.jpeg)
+From this section, the users with administrator level permission can;
+1.  Add new user
+1.  Edit user’s permission
+1.  Delete user 
 
-Clicking on the **'Add a User'** button will direct you to a form where you can add information about the new user. Once you have entered all of the information on a new user, click the **'Sign Up'** button to create the user account, or click **Cancel** to return to the **User List** page.
+![user1](https://cloud.githubusercontent.com/assets/22673432/19633491/15f7972a-99d2-11e6-8c3b-1dc4a000e347.png)
 
-![Create User Form](https://cloud.githubusercontent.com/assets/13153240/13875047/a74beef8-ed23-11e5-96b8-8cf2af7ff9b4.jpeg)
 
-Once the new user has been created, you will be redirected to the **User List** page with a **'success'** message. After the creation of the first non-admin user, the **'Add a User'** button will move to the top right corner (see below). To view the account details for any user, click on the **View** icon and to delete a user, click the **Delete** icon (see below).
+**Add new user**
+You will find the option to add a user on the top right hand side of the users section of the settings page. This will open a new form where you can fill in information to create a new user account to AidStream. The new user accounts created from here will be automatically activated.
 
-![User List Page](https://cloud.githubusercontent.com/assets/13153240/13876349/99ddc9fa-ed2b-11e5-916a-64ec7070d70e.jpeg)
+When the form opens you will find the following user information to be added;
 
-### Updating User Information
+**First/ Last name:** The Name of the person you will be adding as a user
 
-User information, including permission levels, can be edited via the **User Profile** page. From this page, an Admin user can reset passwords and add/edit permissions.
+**Email address:** His or her email address(It has to be un-used)
 
-![User View](https://cloud.githubusercontent.com/assets/13153240/13876437/6ba93988-ed2c-11e5-94aa-cd68dd6653e1.jpeg)
+**User name:** When selecting a user name the organisation abbreviation will automatically be generated in the front (eg if for organisation ‘example’ abv=’ex’ than user will be ‘ex_abc’)
 
-* Clicking on the **'_Reset Password'_** button will load the **Reset User Password** page. Enter a **new password** and **confirm the password**. Then click **Submit** to finalise the reset.
+**Password:** the password that the new user will be using 
 
-* Clicking on the **'_Add/Edit Permission_'** button will display a pop-up dialog box. Select from the list of check boxes, then click the **'_Submit_'** button to set the **permissions** for that user.
+**Permission:** You can select from a list of permissions for the users. (1) Viewer: The user can only look at the data and the information but cannot edit it. (2) Publisher: The user can add new entries, edit new entries, delete entries and publish them as activities. (3) Editor: The user can only add and edit activities (or entries to the activity). (4) Admin: This user has all the privileges.
 
-![User Permission Dialog](https://cloud.githubusercontent.com/assets/13153240/13876528/06e86c02-ed2d-11e5-8760-51df2b8db9df.jpeg)
+![chnge permission 2](https://cloud.githubusercontent.com/assets/22673432/19633507/41dd44ac-99d2-11e6-8237-4bada10f0801.png)
+
+
+### Edit user’s permission
+You can change the permissions of these users according to what you want. 
+
+![user settngs 3](https://cloud.githubusercontent.com/assets/22673432/19633512/545e91f8-99d2-11e6-9635-f58e0ddc2c2c.png)
+
+
+### Delete user
+It is also possible to delete users which were mistakenly created or for any other reasons.
+
+**[How to set up your Organisation's account](How to set up your Organisation's account)**
