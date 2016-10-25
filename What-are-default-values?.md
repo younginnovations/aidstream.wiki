@@ -4,7 +4,7 @@
 
 **Default language:** Default language also acts in a similar manner. Default language is considered when any other languages are not specified.  
 
-**Hierarchy:** IATI allows for activities to be reported hierarchically (eg. parent - child ; programme - project - sub-project, etc). If you are reporting your activities in a flat, non-hierarchical structure enter a "1". If most of your activities are at a lower level you may enter that level here (Those activities with a different level can be edited as you are entering them.)
+**Default Hierarchy:** IATI allows for activities to be reported hierarchically (eg. parent - child ; programme - project - sub-project, etc). If you are reporting your activities in a flat, non-hierarchical structure enter a "1". If most of your activities are at a lower level you may enter that level here (Those activities with a different level can be edited as you are entering them.)
 
 **Default collaboration type:**   The type of collaboration involved in the activity’s disbursements, e.g. “bilateral” or “multilateral
 Default flow type: Whether the activity is funded by Official Development Assistance (ODA), Other Official Flows (OOF), etc
