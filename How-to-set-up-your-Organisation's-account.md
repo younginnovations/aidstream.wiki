@@ -21,6 +21,6 @@ You can find all your organisation's account settings under the **Settings** pag
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
 
-[Next, How to create an activity](How to create an activity)
+**[Next, How to create an activity](How to create an activity)**
 
 **[Back to How to register your organization on Aidstream](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream)**
