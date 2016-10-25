@@ -4,7 +4,7 @@ AidStream requires a Publisher ID and an API Key in order to automatically add a
 
 You will need to first set up an IATI user account and then create a publisher account on the IATI Publisher Registry before you can configure your organisation's settings in AidStream. Instructions on how to do this are on the Registry website.
 
-*Publisher ID *
+**Publisher ID**
 
 When creating an account on the IATI Registry, you will be asked to choose a Publisher ID. We recommend that you use the same identifier you have specified when setting up your AidStream account, as explained on the Registering an organisation userguide page here.
 
