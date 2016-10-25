@@ -129,6 +129,7 @@ http://iatistandard.org/202/codelists/TiedStatus/
 **If you are missing any information when you try to complete your activity draft it will show up. Make the corrects and complete the draft.**
 
 
-**[back](How to create an activity)**
-
+**[Back:How to create an activity](How to create an activity)**
+**[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
+**[To: How do i duplicate an activity?](How do i duplicate an activity?)
 
