@@ -1,8 +1,8 @@
-**Reporting organisation:** This is auto generated from the information that had been given when registering to AidStream
+**Reporting Organisation:** This is auto generated from the information that had been given when registering to AidStream
 
-**organisation identifier:** This is also auto generated from the details that have been given in registration. It is a combination of your registration number and the agency you are registered to. Can only be edited in the settings.
+**Organisation Identifier:** This is also auto generated from the details that have been given in registration. It is a combination of your registration number and the agency you are registered to. Can only be edited in the settings.
 
-**organisation name and multiple languages:** This is your organisation name. If all the name name variations were given then the names can be displayed in different languages when you point your cursor at it. This can be changed in the settings panel organisation information tab, by adding organisation name in other languages below organisation name.
+**Organisation Name and multiple languages:** This is your organisation name. If all the name name variations were given then the names can be displayed in different languages when you point your cursor at it. This can be changed in the settings panel organisation information tab, by adding organisation name in other languages below organisation name.
 
 **This much information is enough to finish up your organisation profile. By clicking ‘complete’ then ‘verified’ and ‘publish’ you will create a organisation file for your organisation in the IATI registry. Any changes to the organisation information will require re saving some information and republishing the organisation file to update the your profile in the registry.**
 
