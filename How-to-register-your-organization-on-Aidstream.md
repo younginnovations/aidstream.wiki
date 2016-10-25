@@ -71,6 +71,6 @@ Once the forms are filled a verification email is sent to the email address. Onc
 [Click here to understand the process of registering to IATI](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
 
-**[Next, how to set up your Organisation's account](How to set up your Organisation's account)**
+**[Next: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
 
 
