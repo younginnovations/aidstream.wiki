@@ -128,10 +128,11 @@ http://iatistandard.org/202/codelists/TiedStatus/
 
 **If you are missing any information when you try to complete your activity draft it will show up. Make the corrects and complete the draft.**
 
+**[Next: How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
 
 **[Back:How to create an activity](How to create an activity)**
 
-**[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
+
 
 **[To: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
