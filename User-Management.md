@@ -28,7 +28,7 @@ From this section, the users with administrator level permission can;
 **Add new user**
 You will find the option to add a user on the top right hand side of the users section of the settings page. This will open a new form where you can fill in information to create a new user account to AidStream. The new user accounts created from here will be automatically activated.
 
-When the form opens you will find the following user information to be added;
+When the form opens you will find the following user information to be added:
 
 **First/ Last name:** The Name of the person you will be adding as a user
 
