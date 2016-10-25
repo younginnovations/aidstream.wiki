@@ -9,7 +9,7 @@
 ##Editing 
 
 **To edit an activity the points to keep in mind**
-![edit](https://cloud.githubusercontent.com/assets/22673432/19674040/d95f94e2-9aa4-11e6-8517-ac5a1ae7eec4.png)
+![actysuh](https://cloud.githubusercontent.com/assets/22673432/19683229/2e1348f4-9ad1-11e6-8a3d-464a0022835c.png)
 
 * Go to the activities page and click on any activity
 * Click on any element in the sidebar to start editing
