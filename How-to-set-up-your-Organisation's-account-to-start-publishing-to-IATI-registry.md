@@ -7,7 +7,7 @@ The main configurations that you will have to set up (listed below) are on the s
 * [Activity Elements checklist](How to select element on activity checklist)
 * [Default values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
 
-**You will to fill these out in order to publish into the IATI registry**
+**You will have to fill these out in order to publish into the IATI registry**
 
 ## How to edit your organisation's account settings
 
