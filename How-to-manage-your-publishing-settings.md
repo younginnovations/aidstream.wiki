@@ -15,4 +15,8 @@
 
 **[How do i register to IATI?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)**
 
+**[Next: How to select element on activity checklist](https://github.com/younginnovations/aidstream/wiki/How%20to%20select%20element%20on%20activity%20checklist)**
+
+**[Back:How to put in your organization information](https://github.com/younginnovations/aidstream/wiki/How-to-put-in-your-organization-information)**
+
 **[Back: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
