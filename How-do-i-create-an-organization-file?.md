@@ -33,10 +33,10 @@ If the documents are in different languages, which are available at different UR
 If the same document has multiple languages within it, then repeat the language element. For every document presented either a title or category is expected (or both).The title element can be repeated for different languages, regardless of the language of the actual document.The free-text instances of title should avoid use of text in CAPITALS, where possible. 
 
 
-**[Next:How do i publish my activity file/organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)**
+**[Next: How do i publish my activity file/organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)**
 
 
 
-**[back:How to manage your activities](How to manage your activities)**
+**[Back: How to manage your activities](How to manage your activities)**
 
 
