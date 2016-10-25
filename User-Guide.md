@@ -1,17 +1,17 @@
-1. [[How to register your organization on Aidstream]]
+ [[How to register your organization on Aidstream]]
 
-2. [[How to set up your Organisation's account to start publishing to IATI registry]]
- 1.  [[How to manage your publishing settings]]
- 2.  [[How to select element on activity checklist]]
- 3.  [[What are default values?]]
+ [[How to set up your Organisation's account to start publishing to IATI registry]]
+ *  [[How to manage your publishing settings]]
+ *  [[How to select element on activity checklist]]
+ *  [[What are default values?]]
 
-3. [[How to manage your activities]]
-   1. [[How to create an activity]]
+[[How to manage your activities]]
+   * [[How to create an activity]]
        * [[How to create an activity with AidStream (Form)]]
        * [[How to use the mass import option for uploading activities]]
-   1. [[How do i duplicate an activity?]]
-   1. [[How to edit/delete activity?]]
-   1. [[How to override activity default?]]
+   * [[How do i duplicate an activity?]]
+   * [[How to edit/delete activity?]]
+   * [[How to override activity default?]]
 
 [[How do i create an organization file?]]
 
