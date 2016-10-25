@@ -18,7 +18,9 @@ The duplicated project/activity will contain all the information from the origin
  * Expenditure
  * Incoming Funds
 
+**[Next: How to edit/delete activity?](https://github.com/younginnovations/aidstream/wiki/How-to-edit-delete-activity%3F)**
+
 **[Back: How to manage your activities](How to manage your activities)**
 
-**[Next: How to edit/delete activity?](How to edit/delete activity?)**
+
 
