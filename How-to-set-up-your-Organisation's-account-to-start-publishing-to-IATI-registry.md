@@ -19,7 +19,7 @@ You can find all your organisation's account settings under the **Settings** pag
 * [Publishing settings] (How to manage your publishing settings)
 * [Activity elements checklist] (How to select element on activity checklist)
 * [Default values] (https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F?)
-* [Users](https://github.com/younginnovations/aidstream/wiki/Managing-Users)
+* [Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 
 **The settings can be viewed by all the users but only the uses with the administrator level permission can edit the information from the settings page.**
 
