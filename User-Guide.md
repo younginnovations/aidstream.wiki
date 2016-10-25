@@ -1,6 +1,6 @@
 1. [[How to register your organization on Aidstream]]
 
-2. [[How to set up your Organisation's account]]
+2. [[How to set up your Organisation's account to start publishing to IATI registry]]
  1.  [[How to manage your publishing settings]]
  2.  [[How to select element on activity checklist]]
  3.  [[What are default values?]]
