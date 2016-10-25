@@ -9,3 +9,7 @@
 ![atcitiy default editetc2](https://cloud.githubusercontent.com/assets/22673432/19674378/85f49e30-9aa7-11e6-94b8-68b6801785be.png)
 
 **The pre-defined default values set at the organisational level will now be overridden for this project, replaced by the new values you have set.**
+
+**[Next: How do i create an organization file?](How do i create an organization file?)**
+
+**[Back:How to manage your activities](How to manage your activities)**
