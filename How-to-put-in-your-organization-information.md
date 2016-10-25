@@ -1,3 +1,5 @@
+![activity hecklist](https://cloud.githubusercontent.com/assets/22673432/19672546/4c12aabe-9a97-11e6-9c12-707af1461d25.png)
+![organization info](https://cloud.githubusercontent.com/assets/22673432/19672658/3b5b6106-9a98-11e6-9474-4a510c1bbcfc.png)
 
 **Once you access the settings page and click on the organization information tab, you get a list of information that you then configure. The explanations for those fields are as follows:**
  
@@ -20,4 +22,4 @@
 
 **Registration number:** Has been explained in registration process.(Def:A number that has been given to an organisation by an official registry of organisations (for example, a national company registrar, or drawn from a government register of charities). (already asked for in the registration process)
 
-**[Back](How to set up your Organisation's account)**
+**[Back to How to set up your Organisation's account](How to set up your Organisation's account)**
