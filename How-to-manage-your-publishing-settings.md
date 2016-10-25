@@ -15,4 +15,4 @@
 
 **[How do i register to IATI?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)**
 
-**[How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
+**[Back: How to set up your Organisation's account to start publishing to IATI registry](How to set up your Organisation's account to start publishing to IATI registry)**
