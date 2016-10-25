@@ -9,9 +9,9 @@
    1. [[How to create an activity]]
        * [[How to create an activity with AidStream (Form)]]
        * [[How to use the mass import option for uploading activities]]
-   1. [[How to duplicate an activty?]]
+   1. [[How do i duplicate an activity?]]
    1. How to edit/delete activity?
-   1. How to overide activity default?
+   1. How to override activity default?
 
 [[How do i create an organization file?]]
 
