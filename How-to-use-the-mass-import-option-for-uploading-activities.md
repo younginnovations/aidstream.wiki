@@ -13,8 +13,28 @@ You can open the csv file and open it with excel or other similar application. D
 
 ### Uploading 
 
-* [Rules] (How to upload and work on the CSV file)
-* [Uploading process] (How to upload and work on the CSV file)
+### General rules to be followed while filling in the CSV file
+
+The concepts and rules for each element is the same as rules mentioned before. So just follow the same concept as you would while using AidStream.
+The activities being uploaded have to be unique, you can't upload the same activity twice
+
+![templete format](https://cloud.githubusercontent.com/assets/22673432/19595802/5f26ded4-97ab-11e6-9854-a52b85333252.PNG)
+
+* When use the CSV file you can use multiple rows for the same activity by using the method shown in the picture. By leaving space between two activities you can allocate more cells for an activity.
+* Point to be noted: Dates should be in the format yy/mm/dd
+
+### Uploading activities
+
+![csv importer uploadetc](https://cloud.githubusercontent.com/assets/22673432/19595884/a7434392-97ab-11e6-941d-75f476432f7f.png)
+
+Once you have created the file to be uploaded, go to the upload page and and go to the ‘choose file’ button and upload your file. Make sure the format is CSV and the structure of the template has not been altered beyond accepted limits. 
+
+![image 1](https://cloud.githubusercontent.com/assets/22673432/19595924/d64797ba-97ab-11e6-9b3a-3e1251969388.png)
+
+If your file has been made correctly then it ends up in the valid section. Now you can add the activity by selecting the valid activities and importing them(top right hand corner). If there are mistakes then the file ends up in the invalid section. If you click on your activity on the invalid section
+![csv importer invalid](https://cloud.githubusercontent.com/assets/22673432/19595942/ee0ea2d0-97ab-11e6-8645-a1d751d70e2a.PNG)
+
+The reason why your upload is invalid will also be shown, implement the changes and upload the file again and get a valid file for import.
 
 
 **[Back:How to create an activity](How to create an activity)**
