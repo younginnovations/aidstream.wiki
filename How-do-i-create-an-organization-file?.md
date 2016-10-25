@@ -25,7 +25,7 @@ When declaring a value-date for any budget, this date must be in the past.
 
 **Documents**
 
-In the IATI organisation standard, documents that relate to the organisation/agency would be linked to. iati-activity specific documents are published via the IATI activity standard.All document-link should be presented in the form of URLs (eg:http://example.org/exampledocument.odt). The URL must resolve to a valid internet address that provides direct access to the document in question.
+In the IATI organisation standard, documents that relate to the organisation/agency would be linked to. iati-activity specific documents are published via the IATI activity standard. All document-link should be presented in the form of URLs (eg:http://example.org/exampledocument.odt). The URL must resolve to a valid internet address that provides direct access to the document in question.
 
 Attention should be paid by the publisher to any links that become obsolete.
 If the documents are in different languages, which are available at different URLs, then repeat the document-link element.
