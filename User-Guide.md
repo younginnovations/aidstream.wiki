@@ -11,7 +11,7 @@
        * [[How to use the mass import option for uploading activities]]
    1. [[How do i duplicate an activity?]]
    1. [[How to edit/delete activity?]]
-   1. How to override activity default?
+   1. [[How to override activity default?]]
 
 [[How do i create an organization file?]]
 
