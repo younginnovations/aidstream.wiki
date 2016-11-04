@@ -3,11 +3,12 @@
 Choose the project that you want to send to draft. This is required in certain cases when your data might not be appearing properly in the registry.
 
 ![repub1](https://cloud.githubusercontent.com/assets/22673432/19998035/7561e684-a292-11e6-9988-6feff0137244.png)
-The process has been explained with the help of republishing 'test', the third one from the picture above.
+
+The process will be explained with the help of republishing 'test', the third one from the picture above.
 
 ### Go to one of the elements
 
-Choose one of the elemnts from the right hand side to edit.
+Choose one of the elemnts from the right hand side.
 
 ![repub2](https://cloud.githubusercontent.com/assets/22673432/19998081/c587ebe0-a292-11e6-894b-5b79f00cf54a.png)
 
