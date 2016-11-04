@@ -24,5 +24,7 @@ Sometimes when you are re-editing and publishing information or in general you a
 
 **[Next: How do i manage my profile ?](https://github.com/younginnovations/aidstream/wiki/How-do-i-manage-my-profile-%3F)**
 
+**[How do i send my activity back to draft](https://github.com/younginnovations/aidstream/wiki/How-do-I-put-my-activity-to-draft%3F)**
+
 **[Back:How do i create an organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-i-create-an-organization-file%3F)**
 
