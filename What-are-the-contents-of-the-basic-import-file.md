@@ -29,3 +29,4 @@
 * Activity Default Language - the default language that is being used eg en,fr,de...
 * Humanitarian - Yes or no/ 1 or 0
 
+**[Back to:How to use the mass import option for uploading activities](https://github.com/younginnovations/aidstream/wiki/How%20to%20use%20the%20mass%20import%20option%20for%20uploading%20activities)**
