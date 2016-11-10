@@ -19,20 +19,20 @@ The concepts and rules for each element is the same as rules mentioned before. S
 
 ![templete format](https://cloud.githubusercontent.com/assets/22673432/19595802/5f26ded4-97ab-11e6-9854-a52b85333252.PNG)
 
-* When use the CSV file you can use multiple rows for the same activity by using the method shown in the picture. By leaving space between two activities you can allocate more cells for an activity.
-* Point to be noted: Dates should be in the format yy/mm/dd
+* When using the CSV template you can use multiple rows for the same activity.By leaving space between two activities you can allocate more cells for an activity. It has been shown in the picture above.
+* Dates should be in the format yy/mm/dd
 
 
 ![csv importer uploadetc](https://cloud.githubusercontent.com/assets/22673432/19595884/a7434392-97ab-11e6-941d-75f476432f7f.png)
 
-Once you have created the file to be uploaded, go to the upload page and and go to the ‘choose file’ button and upload your file. Make sure the format is CSV and the structure of the template has not been altered beyond accepted limits. 
+Once you have created the file to be uploaded, go to the upload page and and go to the ‘choose file’ button and upload your file. Make sure the format is CSV and the structure of the template has not been altered. 
 
 ![image 1](https://cloud.githubusercontent.com/assets/22673432/19595924/d64797ba-97ab-11e6-9b3a-3e1251969388.png)
 
-If your file has been made correctly then it ends up in the valid section. Now you can add the activity by selecting the valid activities and importing them(top right hand corner). If there are mistakes then the file ends up in the invalid section. If you click on your activity on the invalid section
+If your file is correct then it will be counted as valid. Now you can add the successfully upload the activities by selecting the valid ones and importing them(top right hand corner). If there are mistakes then the file will have a red colored highlight to it.
 ![csv importer invalid](https://cloud.githubusercontent.com/assets/22673432/19595942/ee0ea2d0-97ab-11e6-8645-a1d751d70e2a.PNG)
 
-The reason why your upload is invalid will also be shown, implement the changes and upload the file again and get a valid file for import.
+If your file is invalid by clicking on it should show the reason. Based on the feedback implement the changes and upload the file again. 
 
 **[Next: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
