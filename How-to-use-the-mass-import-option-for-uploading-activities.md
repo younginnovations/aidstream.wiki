@@ -32,7 +32,7 @@ Once you have created the file to be uploaded, go to the upload page and and go 
 If your file is correct then it will be counted as valid. Now you can add the successfully upload the activities by selecting the valid ones and importing them(top right hand corner). If there are mistakes then the file will have a red colored highlight to it.
 ![csv importer invalid](https://cloud.githubusercontent.com/assets/22673432/19595942/ee0ea2d0-97ab-11e6-8645-a1d751d70e2a.PNG)
 
-If your file is invalid by clicking on it should show the reason. Based on the feedback implement the changes and upload the file again. 
+If your file is invalid, clicking on it should show the mistakes. Based on the feedback implement the changes and upload the file again. 
 
 **[Next: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
