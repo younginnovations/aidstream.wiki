@@ -7,8 +7,8 @@
 *  **Activity Description (Target Groups)** - There can be only one of these as as well, they can put together along with the other descriptions
 *  **Activity Description (Others)** - There can be only one of these as as well, they can put together along with the other descriptions
 *  **Activity Status** - There can be only one activity status in each activity (yy/mm/dd)
-*  **Actual_Start_Date** - The start date for activities must not exceed the present date  (yy/mm/dd)
-*  **Actual_End_Date** - The end date must not be before the start date and must exceed present date (yy/mm/dd)
+*  **Actual_Start_Date** - Actual Start Date and Actual End Date must be Today or past days  (yy/mm/dd)
+*  **Actual_End_Date** - Actual Start Date and Actual End Date must be Today or past days (yy/mm/dd)
 *  **Planned_Start_Date** - The planned start (yy/mm/dd)
 *  **Planned_End_Date** - The end date must not be before the start date
 *  **Participating Organisation Role** - Enter the role of the participating org. There can be multiple entries but role should not be repeated. Roles should be entered as  1,2,3 or 4 indicating the role. 
