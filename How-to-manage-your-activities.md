@@ -1,7 +1,7 @@
 Managing your activities is about the following details:
 
 * **[[How to create an activity]]**
-How to create an activity within AidStream. This means using the form format within AidStream. This is the most used way of  creating an activity. So it talks about all the parts of creation. The other part that is mentioned here is how to  upload an activity.
+Making an activity from start. Filling the necessary information's needed and the start of the process of publishing to the IATI registry.
 * **[[How do i duplicate an activity?]]**
 How to make another file with the same information (excluding a few). The duplicate file has another identifier though for the activity.
 * **[[How to edit/delete activity?]]**
