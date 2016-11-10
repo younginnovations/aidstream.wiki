@@ -11,22 +11,22 @@
 *  **Actual_End_Date** - The end date must not be before the start date and must exceed present date (yy/mm/dd)
 *  **Planned_Start_Date** - The planned start (yy/mm/dd)
 *  **Planned_End_Date** - The end date must not be before the start date
-*  **Participating Organisation Role** - Enter the role of the participating org. There can be multiple entries but role should not be repeated. Roles should be entered as  1,2,3 or 4 indicating the role. 
+*  **Participating Organisation Role** - Enter the role of the participating org. There can be multiple entries but role should not be repeated. Roles should be entered as  1,2,3 or 4 indicating the role. [further](http://iatistandard.org/202/codelists/OrganisationRole/) 
 *  **Participating Organisation Type** - This is the type of participating organization can be either entered as number or as the type ie: government, international NGO etc 
 *  **Participating Organisation Name** - The name of the participating org
 *  **Participating Organisation Identifier** - The identifier of the participating organization
-*  **Recipient Country Code** - the code for where the country in which the activity is being conducted. The codes are like for example TZ for Tanzania. There can be multiple countries for an activity.
+*  **Recipient Country Code** - the code for where the country in which the activity is being conducted. The codes are like for example TZ for Tanzania. There can be multiple countries for an activity. [further](http://iatistandard.org/202/codelists/Country/)
 *  **Recipient Country Percentage** - The percent generally is counted as 100, if there are more countries it should add up to 100.
-*  **Recipient Region Code** - There can be multiple regions to an activity, region percentage should be given 
+*  **Recipient Region Code** - There can be multiple regions to an activity, region percentage should be given [further](http://iatistandard.org/202/codelists/Region/)
 *  **Recipient Region Percentage** - If there are more than one recipient region's their percentage sum should add up to 100%. Sum of percentage of Recipient Country and Recipient Region must be equal to 100
-*  **Sector Vocabulary** - Sector vocabulary can be repeated but should not be the same
+*  **Sector Vocabulary** - Sector vocabulary can be repeated but should not be the same [further](http://iatistandard.org/202/codelists/SectorVocabulary/)
 *  **Sector Code** - Sector code differ according to the vocabulary
 *  **Sector Percentage** - If there are multiple sectors, their percentage should add up to 100
 
 ### Activity Defaults
 
-* **Activity Default Currency** - the default currency that is being used eg USD,CAD,EUR...
-* **Activity Default Language** - the default language that is being used eg en,fr,de...
+* **Activity Default Currency** - the default currency that is being used eg USD,CAD,EUR [further](http://iatistandard.org/202/codelists/Currency/)
+* **Activity Default Language** - the default language that is being used eg en,fr,de [further](http://iatistandard.org/202/codelists/Language/)
 * **Humanitarian** - Yes or no/ 1 or 0
 
 **[Back to: How to use the mass import option for uploading activities](https://github.com/younginnovations/aidstream/wiki/How%20to%20use%20the%20mass%20import%20option%20for%20uploading%20activities)**
