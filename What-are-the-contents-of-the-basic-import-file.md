@@ -12,7 +12,7 @@
 *  **Planned_Start_Date** - The planned start (yy/mm/dd)
 *  **Planned_End_Date** - The end date must not be before the start date
 *  **Participating Organisation Role** - Enter the role of the participating org. There can be multiple entries but role should not be repeated. Roles should be entered as  1,2,3 or 4 indicating the role. [further](http://iatistandard.org/202/codelists/OrganisationRole/) 
-*  **Participating Organisation Type** - This is the type of participating organization can be either entered as number or as the type ie: government, international NGO etc 
+*  **Participating Organisation Type** - This is the type of participating organization can be either entered as number or as the type ie: government, international NGO etc [further](http://iatistandard.org/202/codelists/OrganisationType/) 
 *  **Participating Organisation Name** - The name of the participating org
 *  **Participating Organisation Identifier** - The identifier of the participating organization
 *  **Recipient Country Code** - the code for where the country in which the activity is being conducted. The codes are like for example TZ for Tanzania. There can be multiple countries for an activity. [further](http://iatistandard.org/202/codelists/Country/)
