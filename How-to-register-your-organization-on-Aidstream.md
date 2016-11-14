@@ -43,9 +43,9 @@ In this step, you will have to fill out the following information of the adminis
 
 **First/last name:** The first and last name of the administrator of the organisation account.
 
-**Email address:** The official email address that will be used for the for the administrator account. This email address is important as a lot of recovery processes will require this address.
+**Email address:** The official email address that will be used for the administrator account. This email address is important as a lot of recovery processes will require this address.
 
-**Secondary Contact at organisation:** The secondary contact at organisation is an important information on AidStream for a certain number of reasons. Mainly this comes in handy to recover the administrator account information if the administrator of the organisation account lose their login credential for various reasons such as when someone from the organisation leaves the organisation and there is no access to the organisation account and publishing activities stops.
+**Secondary Contact at organisation:** The secondary contact at organisation is an important for a certain number of reasons. Mainly this comes in handy to recover the administrator account information if the administrator of the organisation lose their login credential for various reasons, such as when someone from the organisation leaves. activities stops.
 
 
 
@@ -64,7 +64,7 @@ You will always have the option to create more users once you have registered yo
 
 ### Email verification
 
-Once the forms are filled a verification email is sent to the email address. Once the email address has been verified, then only an email is sent to the secondary contact then the others users.
+Once the forms are filled a verification email is sent to the email address. Once the email address has been verified, then only an email is sent to the secondary contact and others users.
 
 **During email verification, ‘Connect me’ link brings you to AidStream. For the administrator user, you have the option to add Publisher ID and API key. But you can add these information later as well.**
 **For other user account, you will be asked to set your password for your account.**
