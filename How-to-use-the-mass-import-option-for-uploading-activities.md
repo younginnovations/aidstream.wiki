@@ -1,4 +1,4 @@
-You can directly add an activity with the help of our CSV converter. On the top right hand side if you hover over Add an New Activity you will get two options to add manually or upload activity options. We have covered adding manually option in (creating an activity section)[https://github.com/younginnovations/aidstream/wiki/User-Guide]. When you click on upload activity you will be directed the page(shown below) from where you will be able to upload activity CSV file.
+You can directly add an activity with the help of our CSV converter. On the top right hand side if you hover over Add an New Activity you will get two options to add manually or upload activity options. We have covered adding manually option in [creating an activity section](https://github.com/younginnovations/aidstream/wiki/User-Guide). When you click on upload activity you will be directed the page(shown below) from where you will be able to upload activity CSV file.
 
 ![aidstream uploading csv1](https://cloud.githubusercontent.com/assets/22673432/19592040/c3be1298-9799-11e6-912b-efdc9e43a06e.png)
 
