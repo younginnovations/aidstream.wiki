@@ -55,3 +55,6 @@ You can correct those datas and upload the file again.
 ###12. Once you have selected the results then click Import button on the top right.
 
 ![group 6](https://cloud.githubusercontent.com/assets/12781253/20749470/997560b8-b71a-11e6-95a1-59b89d6a3648.jpg)
+
+
+## Congratulation! You have successfully imported all the results.
