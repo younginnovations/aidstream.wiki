@@ -2,7 +2,7 @@ You can directly add an activity with the help of our CSV converter. Below shows
 
 # Steps:
 
-###1. Go to Settings and enable result element if you have not and save it.
+###1. Go to Settings and go to activity elements checklist and enable result element if you have not and save it.
 
 ![group 8](https://cloud.githubusercontent.com/assets/12781253/20749472/99cfa0b4-b71a-11e6-8008-88f31f200b27.jpg)
 
