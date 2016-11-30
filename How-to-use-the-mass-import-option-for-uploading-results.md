@@ -34,8 +34,6 @@ Result Importer interface will open.
 
 ###10. Then you will be redirected to Import Results status page.
 
-![group 2](https://cloud.githubusercontent.com/assets/12781253/20749466/9966cb7a-b71a-11e6-8345-17fb6c4a481e.jpg)
-
 Here the importer will validate your datas in your csv files.
 
 All the correct results will be marked green and you will be able to upload them.
@@ -43,6 +41,10 @@ All the correct results will be marked green and you will be able to upload them
 You can filter the result according to valid, invalid and all.
 
 If any of the result's data is incorrect then those result will mark red; you won't be able to upload them.
+
+You click on the result to see which data you have entered is incorrect as shown below.
+
+![group 2](https://cloud.githubusercontent.com/assets/12781253/20749466/9966cb7a-b71a-11e6-8345-17fb6c4a481e.jpg)
 
 You can correct those datas and upload the file again.
 
