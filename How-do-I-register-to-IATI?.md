@@ -25,5 +25,7 @@ Copy your API Key and paste it into the correct field in AidStream’s Publishin
 ![publishing settings new page](https://cloud.githubusercontent.com/assets/22673432/19638050/c94c86a4-99f1-11e6-91ae-70b9dafe0ff3.png)
 
 
+**[Next: IATI Version Upgrade](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)**
+
 
 
