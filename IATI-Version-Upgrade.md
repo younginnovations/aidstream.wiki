@@ -14,3 +14,5 @@ Continuing the upgrade process will upgrade all data available to the newer vers
 
 You can view **Change logs** for each IATI version upgrade, which are listed on [IATI Standard Upgrades](http://iatistandard.org/202/upgrades/).
 
+**[Next: User Management](https://github.com/younginnovations/aidstream/wiki/User-Management)**
+
