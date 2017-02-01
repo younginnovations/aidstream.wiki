@@ -22,5 +22,7 @@ On the profile page, you will find the options to:
 
 The profile page also contains your associated organisation’s information. The users with administrator level permission, can also find the option to edit organisation information. This link will take you to the settings page, to the organisation information section. From here you will be able to update your associated organisation’s information.
 
+**[Next: How do I register to IATI ?](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)**
+
 
 
