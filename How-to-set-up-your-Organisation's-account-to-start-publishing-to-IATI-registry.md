@@ -1,5 +1,5 @@
 
-Once you have [registered](https://github.com/younginnovations/aidstream-new/wiki/Registering-a-new-Organisation) your organisation on AidStream you can log into AidStream using your login credentials. Once you log in, you can go through the onboarding for AidStream which should should give an insight into the application and how to operate it.
+Once you have [registered](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream) your organisation on AidStream you can log into AidStream using your login credentials. Once you log in, you can go through the onboarding for AidStream which should should give an insight into the application and how to operate it.
 
 The main configurations that you will have to set up (listed below) are on the settings page, to be able to start publishing from AidStream.
 
