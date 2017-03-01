@@ -20,7 +20,7 @@ Contents
    * [[How do i duplicate an activity?]]
    * [[How to edit/delete activity?]]
    * [[How to override activity default?]]
-
+   * [[How to delete activity budget information?]]
 [[How do i create an organization file?]]
 
 
