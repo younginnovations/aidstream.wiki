@@ -21,8 +21,8 @@ Contents
    * [[How to edit/delete activity?]]
    * [[How to override activity default?]]
    * [[How to delete activity budget information?]]
-[[How do i create an organization file?]]
 
+[[How do i create an organization file?]]
 
 [How do I publish my activity file or organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)
 
