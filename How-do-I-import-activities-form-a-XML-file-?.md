@@ -15,6 +15,9 @@ If the xml file is valid, then the status of activity being imported is displaye
 
 While the activities are being imported, users can perform other tasks in AidStream. If the site is refreshed, then the list of the imported activities can be seen.
 
+## Failed Activities
+The activities whose IATI identifier is already present in AidStream are not imported. It means that if you already have an activity with IATI Identifier (AA-AAA-123-ABC) in AidStream and if same IATI identifier is present in XML, then only the activity with the identifier is not imported from xml.
+
 ## Identifying Xml Imported Activities
 The activities that are imported from the xml have red warning icon besides its title.
 
