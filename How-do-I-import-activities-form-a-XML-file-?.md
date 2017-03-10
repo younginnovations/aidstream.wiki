@@ -42,7 +42,7 @@ If the uploaded xml file doesn't validate with xml schema, then the users are re
 
 ## Having Trouble Importing Activities from XML
 
-If you have any queries or issues in importing activities from xml, then please shoot us an email at support@aidstream.org. Also, please attach the xml file you were trying upload.
+If you have any queries or issues in importing activities from xml, then please shoot us an email at support@aidstream.org. Also, please attach the xml file you were trying to upload.
 
 
 
