@@ -21,6 +21,7 @@ Contents
    * [[How to edit/delete activity?]]
    * [[How to override activity default?]]
    * [[How to delete activity budget information?]]
+   * [How to import activities from xml?](https://github.com/younginnovations/aidstream/wiki/How-do-I-import-activities-form-a-XML-file-%3F)
 
 [[How do i create an organization file?]]
 
