@@ -1,4 +1,4 @@
-Currently, AidStream supports XML of IATI version "1.03" , "1.05", "2.01" and "2.02". Please make sure your activities are either any one of these mentioned version. 
+Currently, AidStream supports XML for IATI version "1.03" , "1.05", "2.01" and "2.02". Please make sure your activities are any one of these mentioned version. 
 
 ## Uploading the XML file
 * Hover on 'Add Activity' and click on 'Import Activity XML'. 
