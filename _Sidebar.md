@@ -13,10 +13,9 @@
 * [Profile](https://github.com/younginnovations/aidstream/wiki/How-do-I-manage-my-profile-%3F)
 * [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
 
-# Knowledge Base
+# AidStream Contents
 * [Default Values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F)
 
-## Contents
 ### Import
 * [Basic Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-basic-import-file)
 * [Transaction Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-elements-in-the-transaction-template%3F)
