@@ -5,6 +5,9 @@
 # User Guide
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
+###Import
+* [Activities](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
+
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 * [IATI System Versions](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)
@@ -12,6 +15,7 @@
 ### Settings
 * [Profile](https://github.com/younginnovations/aidstream/wiki/How-do-I-manage-my-profile-%3F)
 * [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
+* [Activity Checklist](https://github.com/younginnovations/aidstream/wiki/How-to-select-element-on-activity-checklist)
 
 # Contents
 * [Default Values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F)
