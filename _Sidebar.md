@@ -6,9 +6,14 @@
 * [Registration](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream)
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
+### Organisation
+* [Organization Data](https://github.com/younginnovations/aidstream/wiki/Organisation-Data-Creation)
+
 ### Activity
+* [Add an Activity](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-(Form))
 * [Manage Activity](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-activities)
 * [Delete Activity Budget](https://github.com/younginnovations/aidstream/wiki/How-to-delete-activity-budget-information%3F)
+* [Override Activity Default](https://github.com/younginnovations/aidstream/wiki/How-to-override-activity-default%3F)
 
 ### Publishing
 * [Organization](https://github.com/younginnovations/aidstream/wiki/How-to-publish-my-organization-file%3F)
@@ -18,9 +23,6 @@
 * [Working with CSV](https://github.com/younginnovations/aidstream/wiki/Working-with-CSV-file-for-uploading)
 * [Activities](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
 * [Results](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
-
-### Organisation
-* [Organization Data](https://github.com/younginnovations/aidstream/wiki/Organisation-Data-Creation)
 
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
