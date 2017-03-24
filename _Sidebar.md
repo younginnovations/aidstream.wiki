@@ -2,10 +2,16 @@
 * [Home](https://github.com/younginnovations/aidstream/wiki)
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 
-# Knowledge Base
+# Controls
+* [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
+
+# Settings
+* [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
+
+# Contents/Keywords
 * [Default Values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F)
 
-### Import Contents
+### Import
 * [Basic Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-basic-import-file)
 * [Transaction Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-elements-in-the-transaction-template%3F)
 * [Other Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-other-fields-template-for-import)
