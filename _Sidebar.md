@@ -3,6 +3,7 @@
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 
 # User Guide
+* [Registration](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream)
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
 ### Activity
