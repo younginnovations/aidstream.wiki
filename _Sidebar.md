@@ -6,7 +6,9 @@
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
 ###Import
+* [Working with CSV](https://github.com/younginnovations/aidstream/wiki/Working-with-CSV-file-for-uploading)
 * [Activities](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
+* [Results](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
 
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
