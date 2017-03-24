@@ -22,5 +22,9 @@
 * [Other Fields](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-other-fields-template-for-import)
 * [Other Fields + Transaction](https://github.com/younginnovations/aidstream/wiki/What-are-the-elements-of-other-fields-and-transaction-template%3F)
 
+# IATI
+* [Registry](https://www.iatiregistry.org/about)
+* [Publishers](https://www.iatiregistry.org/publisher)
+
 # Developers
 * [Versioning](https://github.com/younginnovations/aidstream/wiki/Versioning)
