@@ -19,6 +19,9 @@
 * [Activities](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
 * [Results](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
 
+### Organisation
+* [Organization Data](https://github.com/younginnovations/aidstream/wiki/Organisation-Data-Creation)
+
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 * [IATI System Versions](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)
@@ -40,6 +43,7 @@
 # IATI
 * [Registry](https://www.iatiregistry.org/about)
 * [Publishers](https://www.iatiregistry.org/publisher)
+* [Reporting Organisation](https://github.com/younginnovations/aidstream/wiki/Reporting-Organisation)
 
 # Developers
 * [Versioning](https://github.com/younginnovations/aidstream/wiki/Versioning)
