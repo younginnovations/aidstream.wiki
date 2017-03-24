@@ -1,7 +1,6 @@
 # Getting Started
 * [Home](https://github.com/younginnovations/aidstream/wiki)
-
-# [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
+* [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 
 # Knowledge Base
 * [Versioning](https://github.com/younginnovations/aidstream/wiki/Versioning)
