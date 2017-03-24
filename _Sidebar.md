@@ -13,7 +13,7 @@
 * [Profile](https://github.com/younginnovations/aidstream/wiki/How-do-I-manage-my-profile-%3F)
 * [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
 
-# AidStream Contents
+# Contents
 * [Default Values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F)
 
 ### Import
