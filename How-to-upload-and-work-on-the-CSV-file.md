@@ -25,8 +25,8 @@ The reason why your upload is invalid will also be shown, implement the changes 
 
 To upload results you have to go to a particular activity and then the steps to import results is same as uploading activities above.
 
-**[How to use the mass import option for uploading activities](How to use the mass import option for uploading activities)**
+**[[How to use the mass import option for uploading activities]]**
 
-**[How to use the mass import option for uploading results](How to use the mass import option for uploading results)**
+**[[How to use the mass import option for uploading results]]**
 
 **[View creating an activity with AidStream/Form to understand all the elements](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-%28Form%29)**
