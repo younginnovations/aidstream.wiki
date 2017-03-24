@@ -7,6 +7,7 @@
 
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
+* [IATI System Versions](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)
 
 ### Settings
 * [Profile](https://github.com/younginnovations/aidstream/wiki/How-do-I-manage-my-profile-%3F)
