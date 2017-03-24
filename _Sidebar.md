@@ -5,7 +5,11 @@
 # User Guide
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
 
-###Import
+### Publishing
+* [Organization](https://github.com/younginnovations/aidstream/wiki/How-to-publish-my-organization-file%3F)
+* [Activities](https://github.com/younginnovations/aidstream/wiki/Publishing-Workflow)
+
+### Import
 * [Working with CSV](https://github.com/younginnovations/aidstream/wiki/Working-with-CSV-file-for-uploading)
 * [Activities](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
 * [Results](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
