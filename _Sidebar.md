@@ -4,7 +4,10 @@
 
 # User Guide
 * [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
-* [Add an activity](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity)
+
+### Activity
+* [Manage Activity](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-activities)
+* [Delete Activity Budget](https://github.com/younginnovations/aidstream/wiki/How-to-delete-activity-budget-information%3F)
 
 ### Publishing
 * [Organization](https://github.com/younginnovations/aidstream/wiki/How-to-publish-my-organization-file%3F)
