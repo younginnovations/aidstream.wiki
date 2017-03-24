@@ -2,13 +2,14 @@
 * [Home](https://github.com/younginnovations/aidstream/wiki)
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 
-# Controls
+# User Guide
+### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 
-# Settings
+### Settings
 * [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
 
-# Contents/Keywords
+# Knowledge Base
 * [Default Values](https://github.com/younginnovations/aidstream/wiki/What-are-default-values%3F)
 
 ### Import
