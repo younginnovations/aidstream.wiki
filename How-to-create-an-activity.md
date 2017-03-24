@@ -20,5 +20,5 @@ There are two ways to create an activity:
 
 **[Next:How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
-**[Back: How to manage your activities](How to manage your activities)**
+**[Back: How to manage your activities](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-activities)**
 
