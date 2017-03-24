@@ -3,10 +3,13 @@
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 
 # User Guide
+* [Getting Publisher ID & API Key](https://github.com/younginnovations/aidstream/wiki/How-do-I-register-to-IATI%3F)
+
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 
 ### Settings
+* [Profile](https://github.com/younginnovations/aidstream/wiki/How-do-I-manage-my-profile-%3F)
 * [Publishing Settings](https://github.com/younginnovations/aidstream/wiki/How-to-manage-your-publishing-settings)
 
 # Knowledge Base
