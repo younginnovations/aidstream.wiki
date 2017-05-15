@@ -1,6 +1,6 @@
 This living document lays out the plans and roadmap for the development of AidStream. 
 
-#### 1. XML Import for V1.05 and V2.01
+#### 1. XML Import for V1.05 and V2.01 [done]
 XML Import will allow the users to import XML files directly into the system. For now, we will support V1.05 and V2.01 only to start with in this release.
 
 #### 2. Improved Organisation Public Page Dashboard
@@ -12,13 +12,13 @@ We plan to introduce wizard based activity creation process, where the users wil
 #### 4. Integration with IATI Datastore for Organisation Identifiers
 Currently the users will have to find the organisation identifiers of any organisation, that they are entering into the system like in participating organisation, provider organisation in transaction. We plan to integrate the system with the datastore so that the users would be able to select the organisation identifier from the list, which will be powered by the datastore API.  
 
-#### 5. Public Activity View Page
+#### 5. Public Activity View Page [partial done]
 AidStream doesn't have activity view page for public. These will be linked through the organisation public page, and the users will be able to share their activity page through different social media. The activity page will also have commenting feature (like disqus or facebook), which could be enabled/disabled by the users themselves. 
 
-#### 6. Results CSV Import
+#### 6. Results CSV Import [done]
 The results element has a complex structure, making the entry process difficult. The users will be able to import the results via CSV into the system. 
 
-#### 7. Localisation
+#### 7. Localisation 
 We plan to introduce the localised version of Aidstream in at least one language (probably spanish) to start with. 
 
 #### 8. Introduce Activity-level Access
@@ -33,10 +33,10 @@ We plan to introduce the freemium model in AidStream to give better services to 
 #### 11. Integration with IATI Registry
 Users will be able to create the Registry Account directly through AidStream, without having to go to Registry. 
 
-#### 12. Improved UI
+#### 12. Improved UI [continuous work]
 The current data entry UI will be improved for better usability. 
 
-#### 13. Improved Activity CSV Import
+#### 13. Improved Activity CSV Import [done]
 The current Activity CSV import will be improved to mimic the current CSV converter (maintained by IATI secretariat), which will include number of major IATI elements.
 
 #### 14. Migrate all xml files and documents to Amazon S3
@@ -44,4 +44,7 @@ The XML files and documents uploaded to AidStream will be served from Amazon S3,
 
 #### 15. Embed functionality
 Users will be able to embed the content like project details, visualisations, project list to their websites or other platforms. 
+
+
+
 
