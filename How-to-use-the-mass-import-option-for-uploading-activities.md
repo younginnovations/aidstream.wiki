@@ -36,7 +36,7 @@ If your file is invalid, clicking on it should show the mistakes. Based on the f
 
 **[Next: How do i duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
-**[Back:How to create an activity](How to create an activity)**
+**[Back:How to create an activity](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-(Form))**
 
 **[View creating an activity with AidStream/Form to understand all the elements](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-%28Form%29)**
 
