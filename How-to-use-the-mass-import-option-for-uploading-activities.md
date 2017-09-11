@@ -5,7 +5,7 @@ You can directly add an activity with the help of our CSV converter. On the top 
 After you reach this page, go to ‘download activity template’ which should give you four download options. The options you will receive for downloading templates will be as follows.
 
 * [Basic template](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-basic-import-file): The basic template will contain the elements of basic field and activity default.
-* [Other field template](What are the contents of the other fields template for import): will contain the elements of basic field, activity default and other fields.
+* [Other field template](https://github.com/younginnovations/aidstream/wiki/What-are-the-contents-of-the-other-fields-template-for-import): will contain the elements of basic field, activity default and other fields.
 * [Transaction template](https://github.com/younginnovations/aidstream/wiki/What-are-the-elements-in-the-transaction-template%3F): Will contain element of basic field, activity default and transaction
 * [Other field + transaction template](https://github.com/younginnovations/aidstream/wiki/What-are-the-elements-of-other-fields-and-transaction-template%3F): Will contain element of basic field, activity default, transaction and other fields.
 
