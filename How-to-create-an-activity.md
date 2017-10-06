@@ -10,7 +10,7 @@ An activity is a set of information describing each of your organization’s dev
 There are two ways to create an activity:
 
 1. [Form-based Entry](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-(Form)) - Creating activities within AidStream
-2. [Bulk Activity Import](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)] - Using a CSV template to enter information and uploading it
+2. [Bulk Activity Import](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities) - Using a CSV template to enter information and uploading it
 
 
 
