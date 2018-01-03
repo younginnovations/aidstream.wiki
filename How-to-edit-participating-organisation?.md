@@ -10,7 +10,7 @@ There might be cases where you have partner organisation (with incomplete inform
 
 ![image](https://user-images.githubusercontent.com/120488/34484509-2aa8ae62-efed-11e7-8d6a-112e9b1f8470.png)
 
-You need to create new organisation. If you create from Organisation interface, it will not have any activity linked.
+You need to [create new organisation](https://github.com/younginnovations/aidstream/wiki/How-to-create-a-new-participating-organisation%3F). If you create from Organisation interface, it will not have any activity linked.
 
 ![image](https://user-images.githubusercontent.com/120488/34484518-445adefc-efed-11e7-9594-d7f6f1b63d16.png)
 
