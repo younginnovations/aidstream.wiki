@@ -12,7 +12,7 @@ If the organisation you are looking for is listed, just select it. All other org
 
 ![image](https://user-images.githubusercontent.com/120488/34477944-dee75626-efc5-11e7-9a13-3e954b7426d7.png)
 
-If you found the organisation but not the one you are looking for (for example, the organisation you are looking for is based on different country than the one shown), you may choose to create organisation using `Organisation Finder`.
+If you found the organisation but not the one you are looking for (for example, the organisation you are looking for is based on different country than the one shown), you may choose to create organisation using [`Organisation Finder`](#using-organisation-finder-to-create-organisation).
 
 ![image](https://user-images.githubusercontent.com/120488/34477256-bd13e17c-efc0-11e7-9e83-f00d3dd413e8.png)
 
