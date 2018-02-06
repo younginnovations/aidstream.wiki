@@ -30,7 +30,7 @@ Click `Use Organisation Finder`. You will see a popup as shown below. If you hav
 
 You will see the list of organization lists from http://org-id.guide.
 
-> If you don't have any idea on which option to choose, just don't select the list and don't type the organization identifier. You will be fine with blank organisation identifier than the incorrect one.
+> If you don't have any idea on which option to choose, just select some random list-name and don't type the organization identifier. You will be fine with blank organisation identifier than the incorrect one.
 
 ![image](https://user-images.githubusercontent.com/120488/34477581-3e5f5e8a-efc3-11e7-88e9-78be41bb23aa.png)
 
