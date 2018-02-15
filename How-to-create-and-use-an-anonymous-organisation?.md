@@ -6,7 +6,7 @@ If you are creating anonymous organisation for the first time, you may not find 
 
 ![image](https://user-images.githubusercontent.com/120488/36247869-9fa186de-125d-11e8-9696-c50ce9df021c.png)
 
-You will be asked to select organiation type and country where it is based. Choose the appropriate one. As for the organisation list, choose any one the list to proceed and keep the identifier field blank. 
+You will be asked to select `Organisation Type` and `Country` where it is based. Choose the appropriate one. As for the `Organisation List`, choose any one of the list to proceed and keep the identifier field `blank`. 
 
 ![image](https://user-images.githubusercontent.com/120488/36248004-19016260-125e-11e8-8cf2-eb38adb1d231.png)
 
