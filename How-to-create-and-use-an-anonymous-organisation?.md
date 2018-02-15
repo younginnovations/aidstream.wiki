@@ -2,7 +2,7 @@ Click on the Participating Organisation, you will get a form as shown below.
 
 ![image](https://user-images.githubusercontent.com/120488/36247767-55a714e0-125d-11e8-8742-65f32b233a94.png)
 
-If you are creating anonymous organisation for the first time, you may not find that in the list. Use your preferred name in place of `anonymous` below. Click `Use Organisation Finder` to create that anonymous organisation. 
+If you are creating anonymous organisation for the first time, you may not find that in the list. Use `anonymous` or your preferred name. Click `Use Organisation Finder` to create that anonymous organisation. 
 
 ![image](https://user-images.githubusercontent.com/120488/36247869-9fa186de-125d-11e8-9696-c50ce9df021c.png)
 
