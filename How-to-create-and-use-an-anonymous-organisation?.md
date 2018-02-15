@@ -1,4 +1,4 @@
-Click on the Participating Organisation, you will get a form as shown below.
+Click on the `Participating Organisation`, you will get a form as shown below.
 
 ![image](https://user-images.githubusercontent.com/120488/36247767-55a714e0-125d-11e8-8742-65f32b233a94.png)
 
