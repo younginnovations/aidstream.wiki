@@ -1,0 +1,1 @@
+* [[How to delete an element with mandatory field(s)?]]
