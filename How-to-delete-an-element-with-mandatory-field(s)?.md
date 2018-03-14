@@ -2,7 +2,7 @@ There are mandatory fields in different element like in `Related Activity`, you 
 
 ![image](https://user-images.githubusercontent.com/120488/37400776-0fcdabbc-27ae-11e8-897c-38dcaad4c846.png)
 
-However if you decide not to include that element in your activity, you would click `delete` icon. If you have multiple elements and you include at-least one element and save, then it works. 
+However if you decide not to include that element in your activity, you would click `delete` icon. If you have multiple elements (after `Add More`) and you include at-least one element and save, then it works. 
 
 ![image](https://user-images.githubusercontent.com/120488/37400857-58aa6866-27ae-11e8-9181-67d1ad0d86fc.png)
 
