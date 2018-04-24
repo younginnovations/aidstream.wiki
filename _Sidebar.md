@@ -1,6 +1,7 @@
 # Getting Started
 * [Home](https://github.com/younginnovations/aidstream/wiki)
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
+* [[FAQs]]
 
 # User Guide
 * [Registration](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream)
