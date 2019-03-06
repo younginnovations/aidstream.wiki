@@ -78,4 +78,4 @@ You can correct those data and upload the file again.
 
 Once the transactions have been imported, you can always edit them manually and update the data. 
 
-**Overwtiting data in Transaction** 
+[Overwriting the Transaction data through CSV](https://github.com/younginnovations/aidstream/wiki/Over-writing-data-in-Transaction-through-CSV)
