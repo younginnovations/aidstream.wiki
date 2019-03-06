@@ -6,7 +6,11 @@ The activities being uploaded have to be unique, you can't upload the same activ
 ![templete format](https://cloud.githubusercontent.com/assets/22673432/19595802/5f26ded4-97ab-11e6-9854-a52b85333252.PNG)
 
 * When use the CSV file you can use multiple rows for the same activity by using the method shown in the picture. By leaving space between two activities you can allocate more cells for an activity.
-* Point to be noted: Dates should be in the format yy/mm/dd
+
+*Point to be noted* 
+- Dates should be in the format yy/mm/dd
+- The header of the template should not be edited or deleted.
+- The cell must be left empty if there is no data for the related heading.
 
 ### Uploading activities
 
