@@ -23,6 +23,7 @@
 ### Import
 * [Working with CSV](https://github.com/younginnovations/aidstream/wiki/Working-with-CSV-file-for-uploading)
 * [Activities CSV](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-activities)
+* [Working with Transaction CSV](https://github.com/younginnovations/aidstream/wiki/Working-with-Transaction-CSV)
 * [Activities XML](https://github.com/younginnovations/aidstream/wiki/How-do-I-import-activities-form-a-XML-file-%3F)
 * [Results CSV](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
 
