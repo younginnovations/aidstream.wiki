@@ -17,6 +17,7 @@ There are two ways to create an activity:
 
 
 
+**[Next: How to create an activity with AidStream (Form)](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-(Form))**
 
 **[Next: How do I duplicate an activity?](https://github.com/younginnovations/aidstream/wiki/How-do-i-duplicate-an-activity%3F)**
 
