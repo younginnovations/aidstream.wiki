@@ -44,8 +44,7 @@ But in the case of CSV file uploading, the yellow message doesn’t need to be i
 
 **9. How to mentioned hierarchy in an activity?**
 > Hierarchy is a mandatory default value. The hierarchical level within the reporting organization’s subdivision of its units of aid. (eg activity = 1; sub-activity = 2; sub-sub-activity = 3). If the hierarchy is not reported, then 1 is assumed. But when we are reporting sub-activity or sub-sub-activity, it can be mentioned through the respective activity view page.
-
-![AidStream_-_Activity_Defaults](/uploads/b72ae823d294b60a97d11368f5b7d6fe/AidStream_-_Activity_Defaults.png)
+![AidStream - Activity Defaults](https://user-images.githubusercontent.com/42827731/60700230-d13c5600-9f16-11e9-81d1-420d08acf94d.png)
 
 > Click into “Override Activity Default’ lies in the top right side. Edit the value of “Default Hierarchy” as required.
 With the mentioned of units, related activity should be populated and parent activity should be linked for the clarity. And to avoid double counting, financial transactions should only be reported at the lowest hierarchical level.
@@ -66,7 +65,7 @@ With the mentioned of units, related activity should be populated and parent act
 
 **1. In what ways, activities are downloaded through AidStream?**
 > We have a page “download” where you can download a complete activity, simple activity containing basic elements, & only transactions of the activities.
-![AidStream_-_Downloads](/uploads/a62a6adf2545ca089f230c291a670c53/AidStream_-_Downloads.png)
+![AidStream - Activity Defaults](https://user-images.githubusercontent.com/42827731/60700189-a225e480-9f16-11e9-9e19-727a1d19471d.png)
 
 **2. Who can use AidStream?**
 > AidStream is an online platform for organisations that wish to publish aid data in accordance with the International Aid Transparency Initiative(IATI) format but want to avoid dealing with the complexities of creating XML.
