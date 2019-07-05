@@ -65,7 +65,7 @@ With the mentioned of units, related activity should be populated and parent act
 
 **1. In what ways, activities are downloaded through AidStream?**
 > We have a page “download” where you can download a complete activity, simple activity containing basic elements, & only transactions of the activities.
-![AidStream - Activity Defaults](https://user-images.githubusercontent.com/42827731/60700189-a225e480-9f16-11e9-9e19-727a1d19471d.png)
+![AidStream - Downloads](https://user-images.githubusercontent.com/42827731/60700281-02b52180-9f17-11e9-8711-4b6c6e283004.png)
 
 **2. Who can use AidStream?**
 > AidStream is an online platform for organisations that wish to publish aid data in accordance with the International Aid Transparency Initiative(IATI) format but want to avoid dealing with the complexities of creating XML.
