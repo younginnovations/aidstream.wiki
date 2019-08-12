@@ -1,5 +1,9 @@
 **Default values are those values that can be set up in the beginning so that they appear in all of your activities.**
 
+Once you access the settings page and click on the `default values` tab, you will get a list of information as below that you then configure. The explanations for those fields are as follows:
+
+![AidStream - Settings (1)](https://user-images.githubusercontent.com/42827731/62847734-8d97f180-bcf7-11e9-9d62-18badec08e08.png)
+
 **Default currency**: This is the default value of currency that is used for all currency related entries. There are some instances where aidstream asks for currency if default currency is present that the entry is in the default currency when currency is left ‘blank’.
 
 **Default language:** Default language also acts in a similar manner. Default language is considered when any other languages are not specified.  
