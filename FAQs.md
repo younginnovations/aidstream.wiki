@@ -71,7 +71,7 @@ With the mentioned of units, related activity should be populated and parent act
 > AidStream is an online platform for organisations that wish to publish aid data in accordance with the International Aid Transparency Initiative(IATI) format but want to avoid dealing with the complexities of creating XML.
 
 **3. Does the data get removed in IATI if we delete data in AidStream?**
-> No, the data doesn’t get removed in IATI if we delete data in AidStream. But once the data is deleted, it cannot be restored to make further changes through AidStream.
+> Yes, the data gets removed in IATI if we delete data in AidStream. Please contact the AidStream team through support@aidstream.org if you need any further information.
 
 **4. How the system gets upgraded of AidStream?**
 > With the upgrade in standard of IATI, the AidStream system gets upgraded. But, the continuous improvement goes on with the user perspective.
