@@ -9,6 +9,7 @@
 
 ### Organisation
 * [Organization Data](https://github.com/younginnovations/aidstream/wiki/Organisation-Data-Creation)
+* [Publish Organization Data](https://github.com/younginnovations/aidstream/wiki/How-to-publish-my-organization-file%3F)
 
 ### Activity
 * [Add an Activity](https://github.com/younginnovations/aidstream/wiki/How-to-create-an-activity-with-AidStream-(Form))
