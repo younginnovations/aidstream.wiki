@@ -25,7 +25,7 @@ Contents
 
 [[How do i create an organization file?]]
 
-[How do I publish my activity file or organization file?](https://github.com/younginnovations/aidstream/wiki/How-do-I-publish-my-activity-file-or--organization-file%3F)
+[How do I publish my activity file or organization file?](https://github.com/younginnovations/aidstream/wiki/Publishing-Workflow)
 
 [[How do i manage my profile ?]]
 
