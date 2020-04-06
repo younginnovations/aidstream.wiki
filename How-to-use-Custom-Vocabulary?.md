@@ -34,6 +34,7 @@ Let's take an example of Sector Vocabulary.
 
 After you have added the custom vocabulary for Sector and select **98** or **99** in the vocabulary, you can see the **Use my custom vocab** checkbox just below the Vocabulary drop down in Sector Element. 
 
+<img width="881" alt="Screen Shot 2020-04-06 at 12 38 52" src="https://user-images.githubusercontent.com/18477559/78533034-f47a9580-7807-11ea-8c88-e6f5db25b8bb.png">
 
 By clicking on the checkbox, the **Vocabulary Url** is automatically filled with the custom vocabulary URL maintained at Aidstream. The custom code and description you have filled will also be automatically filled in the Sector Code as shown in the image below
 
