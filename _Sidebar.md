@@ -28,6 +28,10 @@
 * [Activities XML](https://github.com/younginnovations/aidstream/wiki/How-do-I-import-activities-form-a-XML-file-%3F)
 * [Results CSV](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
 
+### Pro Features
+* [Custom Vocabulary] (https://github.com/younginnovations/aidstream/wiki/How-to-use-Custom-Vocabulary%3F)
+* [Simplify UI] (https://github.com/younginnovations/aidstream/wiki/How-to-Simplify-the-Activity-Forms---User-Interface%3F)
+
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
 * [IATI System Versions](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)
