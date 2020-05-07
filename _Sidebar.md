@@ -31,6 +31,7 @@
 ### Pro Features
 * [Custom Vocabulary](https://github.com/younginnovations/aidstream/wiki/How-to-use-Custom-Vocabulary%3F)
 * [Simplify UI](https://github.com/younginnovations/aidstream/wiki/How-to-Simplify-the-Activity-Forms---User-Interface%3F)
+* [Results XLS](https://github.com/younginnovations/aidstream/wiki/Results-XLS-download-and-upload)
 
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
