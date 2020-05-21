@@ -2,6 +2,7 @@
 * [Home](https://github.com/younginnovations/aidstream/wiki)
 * [Changelogs](https://github.com/younginnovations/aidstream/wiki/Changelog)
 * [[FAQs]]
+* [COVID-19 data](https://github.com/younginnovations/aidstream/wiki/How-to-publish-data-on-COVID-19)
 
 # User Guide
 * [Registration](https://github.com/younginnovations/aidstream/wiki/How-to-register-your-organization-on-Aidstream)
