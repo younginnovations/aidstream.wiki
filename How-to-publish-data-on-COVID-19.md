@@ -1,4 +1,4 @@
-# Where to publish data on COVID-19
+## Where to publish data on COVID-19
 
 AidStream is set up to allow you to publish COVID-19 data as per the IATI publishing guidance.
 
