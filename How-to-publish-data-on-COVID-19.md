@@ -23,13 +23,13 @@ Check you are using CORE:
 Check your IATI version
 * See if there is an ‘update available' button in the top middle of your screen. Click this button and then follow the instructions. 
 
-(picture1)
+![image](https://user-images.githubusercontent.com/120488/82907292-239ac100-9f86-11ea-895a-bf3e4cb969a4.png)
 
 Check you have the required elements:
 * All AidStream CORE accounts contain basic activity data elements. To publish COVID-19 data you will need to select the extra data elements highlighted below. To select them, go to **Settings - Activity Elements Checklist**.
 * You will need to make sure the ‘Tag’ and ‘Humanitarian Scope’ elements are selected under the Classifications section.
 
-(picture2)
+![image](https://user-images.githubusercontent.com/120488/82907338-3614fa80-9f86-11ea-9231-92f94591fbea.png)
 
 ---------------------------------------------------------------------------------------------------
 
@@ -39,7 +39,7 @@ Check you have the required elements:
 
 ‘COVID-19’ should be added to the title and description of the activity. This can be added to both new activities and those which are already published.
 
-(picture3)
+![image](https://user-images.githubusercontent.com/120488/82907359-3f05cc00-9f86-11ea-8830-fb6bdea080d3.png)
 
 ### 2. Transaction descriptions
 
@@ -47,11 +47,11 @@ If particular transactions are related to COVID-19, you should add ‘COVID-19�
 
 To add a description, go to the Transactions page and click on the edit (pen symbol) button.
 
-(picture4)
+![image](https://user-images.githubusercontent.com/120488/82907410-4d53e800-9f86-11ea-9257-01821b3ffd0a.png)
 
 Then scroll down until you see the Description field.
 
-(picture5)
+![image](https://user-images.githubusercontent.com/120488/82907426-547af600-9f86-11ea-861b-69570edcf8fc.png)
 
 ### 3. Humanitarian Scope
 
@@ -61,7 +61,7 @@ You should enter details for both an ‘emergency’ with GLIDE code: **EP-2020-
 
 This looks like:
 
-(picture6)
+![image](https://user-images.githubusercontent.com/120488/82907465-5fce2180-9f86-11ea-978a-84385adf6213.png)
 
 If you cannot find the option to add a humanitarian scope element, please go to the ‘setting up your account’ section at the top of this page.
 
@@ -71,7 +71,7 @@ Only in cases where your organisation **does not allow** you to use the humanita
 
 Tag can be found under the classifications section. The Tag vocabulary should be set to **99** and ‘**COVID-19**’ as the code:
 
-(picture7)
+![image](https://user-images.githubusercontent.com/120488/82907495-69f02000-9f86-11ea-8875-70e54b4b1fd1.png)
 
 If you cannot find the option to add a tag element, please go to the ‘setting up your account’ section at the top of this page.
 
@@ -81,15 +81,15 @@ If your activity is partially or fully humanitarian, a humanitarian flag should 
 	
 To mark an activity as humanitarian, click on the ‘Override Activity Default’ button at the top of your activity (note, when you set up your account you selected a default value for your activities. This can be changed in settings).
 
-(picture8)
+![image](https://user-images.githubusercontent.com/120488/82907546-78d6d280-9f86-11ea-8235-c28216cc44cb.png)
 
 If your activity is partially humanitarian, you should also mark specific transactions as being humanitarian. To do this, go to the Transactions page and click on the edit (pen symbol) button.
 
-(picture4)
+![image](https://user-images.githubusercontent.com/120488/82907410-4d53e800-9f86-11ea-9257-01821b3ffd0a.png)
 
 You can then select ‘yes’ or ‘no’ in the humanitarian field.
 
-(picture9)
+![image](https://user-images.githubusercontent.com/120488/82907625-9310b080-9f86-11ea-95f4-d5afba04a1fd.png)
 
 Not all activities responding to the COVID-19 pandemic will be classified as ‘humanitarian’, so **please only use** the Humanitarian flag where relevant.
 
