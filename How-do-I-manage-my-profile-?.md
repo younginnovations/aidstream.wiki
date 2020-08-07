@@ -9,11 +9,11 @@ Access the 'My profile' page by clicking on button on the top right hand side. A
 1. Timezone setting for your account
 1. Language setting for your account
 1. Permission assigned to your account
+1. Associated Organisation 
 
 The profile page also contains the secondary contact information which is only available to the users with administrator level permission to view and edit.
 
-![aidstream profile rakesh](https://cloud.githubusercontent.com/assets/22673432/19633430/65fea494-99d1-11e6-99d8-a0dedacd86a4.png)
-
+<img width="815" alt="Screen Shot 2020-08-07 at 9 12 06 AM" src="https://user-images.githubusercontent.com/20502698/89606889-e198d000-d890-11ea-8e49-f4a523e45e7d.png">
 
 On the profile page, you will find the options to:
 
