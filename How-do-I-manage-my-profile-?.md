@@ -18,7 +18,7 @@ The profile page also contains the secondary contact information which is only a
 On the profile page, you will find the options to:
 
 1. Edit Profile
-1. Change Password
+1. Edit Organisation info
 
 The profile page also contains your associated organisation’s information. The users with administrator level permission, can also find the option to edit organisation information. This link will take you to the settings page, to the organisation information section. From here you will be able to update your associated organisation’s information.
 
