@@ -7,7 +7,7 @@
 
 **API key:** https://iatiregistry.org/user/register register here and go through the process for API key
 
-![publishing settings21](https://cloud.githubusercontent.com/assets/22673432/19672776/2706efb2-9a99-11e6-971b-8688db187262.png)
+<img width="801" alt="Screen Shot 2020-08-11 at 5 29 57 PM" src="https://user-images.githubusercontent.com/20502698/89896276-e648e580-dbfc-11ea-8bdf-aa4e0c572854.png">
 
 **Unsegmented/segmented publishing:** To choose whether to publish segmented file(s) according to country or region or to publish the file in an unsegmented format to the IATI registry. By default, AidStream publishes unsegmented file to the IATI registry.
 
