@@ -18,8 +18,7 @@ Once you have created an account in the IATI Registry you will need to enter the
 
 You can find your API Key by logging into the IATI Registry, clicking the 'My account' tab in the User Account dashboard, and scrolling down the page to where the API Key is located. The API key is clearly marked and looks like a series of numbers and letters, coloured red (see below).
 
-<img width="454" alt="Screen Shot 2020-08-11 at 5 50 52 PM" src="https://user-images.githubusercontent.com/20502698/89895591-ccf36980-dbfb-11ea-8c15-e545b6524c50.png">
-
+<img width="465" alt="Screen Shot 2020-08-11 at 5 57 02 PM" src="https://user-images.githubusercontent.com/20502698/89895930-5014bf80-dbfc-11ea-8aa7-3262809a0348.png">
 
 Copy your API Key and paste it into the correct field in AidStream’s Publishing settings page below
 
