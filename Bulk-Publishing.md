@@ -1,4 +1,3 @@
-## Bulk Publishing 
 ### Things you need to know
 With the Bulk Publish feature, users can publish all the activities with one click instead of having to publish each activity individually.
 Bulk publishing	can only be done on the activities which are in the ‘Completed’ and ‘Verified’ state. 
