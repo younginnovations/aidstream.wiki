@@ -35,7 +35,7 @@
 * [Results XLS](https://github.com/younginnovations/aidstream/wiki/Results-XLS-download-and-upload)
 * [Unpublish Activity](https://github.com/younginnovations/aidstream/wiki/Unpublish-Activity)
 * [Bulk Publish]
-* [Multiple Transaction Upload]
+* [Activity With Transactions]
 
 ### Controls
 * [Manage Users](https://github.com/younginnovations/aidstream/wiki/User-Management)
