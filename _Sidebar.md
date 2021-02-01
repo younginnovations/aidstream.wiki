@@ -29,7 +29,7 @@
 * [Results CSV](https://github.com/younginnovations/aidstream/wiki/How-to-use-the-mass-import-option-for-uploading-results)
 
 ### Pro Features
-* [Unlimited Documents Storage] (https://github.com/younginnovations/aidstream/wiki/Unlimited-Documents-Storage)
+* [Unlimited Documents Storage](https://github.com/younginnovations/aidstream/wiki/Unlimited-Documents-Storage)
 * [Custom Vocabulary](https://github.com/younginnovations/aidstream/wiki/How-to-use-Custom-Vocabulary%3F)
 * [Simplified UI](https://github.com/younginnovations/aidstream/wiki/How-to-Simplify-the-Activity-Forms---User-Interface%3F)
 * [Results XLS](https://github.com/younginnovations/aidstream/wiki/Results-XLS-download-and-upload)
