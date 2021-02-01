@@ -1,0 +1,1 @@
+Unlimited documents storage allows the user to upload documents and save them without having to worry about the storage capacity. For pro users, the documents capacity AidStream hosts is not capped whereas the capacity is limited for free users. 
