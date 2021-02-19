@@ -20,7 +20,7 @@ The concepts and rules for each element is the same as rules mentioned before. S
 ![templete format](https://cloud.githubusercontent.com/assets/22673432/19595802/5f26ded4-97ab-11e6-9854-a52b85333252.PNG)
 
 * When using the CSV template you can use multiple rows for the same activity.By leaving space between two activities you can allocate more cells for an activity. It has been shown in the picture above.
-* Dates should be in the format yy/mm/dd
+* Dates should be in the format yyyy/mm/dd or dd/mm/yyyy format 
 
 
 ![csv importer uploadetc](https://cloud.githubusercontent.com/assets/22673432/19595884/a7434392-97ab-11e6-941d-75f476432f7f.png)
