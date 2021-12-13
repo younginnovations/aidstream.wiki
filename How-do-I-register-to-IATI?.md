@@ -14,16 +14,13 @@ When creating an account on the IATI Registry, you will be asked to choose a Pub
 
 Once you have created an account in the IATI Registry you will need to enter the Publisher ID and API Key which IATI have provided you with into the AidStream 'Settings' page (see below).
 
-**The API Key**
+**API Token**
 
-You can find your API Key by logging into the IATI Registry, clicking the 'My account' tab in the User Account dashboard, and scrolling down the page to where the API Key is located. The API key is clearly marked and looks like a series of numbers and letters, coloured red (see below).
+You can find your API token by logging into the IATI Registry, clicking the '**My Account**' tab in the User Account dashboard. Go to the ‘**API Tokens**’ option. Type in your organisation’s name in the ‘**Name**’ text box. 
 
-<img width="465" alt="Screen Shot 2020-08-11 at 5 57 02 PM" src="https://user-images.githubusercontent.com/20502698/89895930-5014bf80-dbfc-11ea-8aa7-3262809a0348.png">
+Copy your API token and paste it into the correct field in AidStream’s Publishing settings page below.
 
-Copy your API Key and paste it into the correct field in AidStream’s Publishing settings page below
-
-![publishing settings new page](https://cloud.githubusercontent.com/assets/22673432/19638050/c94c86a4-99f1-11e6-91ae-70b9dafe0ff3.png)
-
+![](https://gitlab.yipl.com.np/web-apps/aidstream-new/uploads/8d654ea282ade64db799df86858f51ad/8F8EE071-3FCF-42F0-A9CA-328CA7D72FC9.jpeg)
 
 **[Next: IATI Version Upgrade](https://github.com/younginnovations/aidstream/wiki/IATI-Version-Upgrade)**
 
